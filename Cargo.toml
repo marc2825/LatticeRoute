@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 description = "Integer replay and optimization for trade routing"
+repository = "https://github.com/marc2825/LatticeRoute"
+readme = "README.md"
+keywords = ["defi", "amm", "arbitrage", "routing", "optimization"]
+categories = ["finance", "algorithms", "mathematics"]
 
 [workspace]
 members = [

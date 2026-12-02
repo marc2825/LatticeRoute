@@ -10,6 +10,22 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "NOTICE", "licenses/*.txt", "vendor/routeviz/LICENSE"]
 requires-python = ">=3.10"
+keywords = ["defi", "amm", "arbitrage", "routing", "optimization", "benchmark"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Rust",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Repository = "https://github.com/marc2825/LatticeRoute"
+Documentation = "https://github.com/marc2825/LatticeRoute/blob/main/docs/format.md"
+Issues = "https://github.com/marc2825/LatticeRoute/issues"
 
 [project.scripts]
 latticeroute-bench = "latticeroute.cli:main"

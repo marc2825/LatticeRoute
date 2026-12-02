@@ -1,6 +1,6 @@
 # Publication scope
 
-The public repository starts from a fresh source snapshot. LatticeRoute's development repository holds the original Git history and the audit archive. The upstream revisions, licenses, and study references are documented with the exported source. [Provenance](../PROVENANCE.md) · [License notices](../NOTICE)
+The [public repository](https://github.com/marc2825/LatticeRoute) starts from a fresh source snapshot. LatticeRoute's development repository holds the original Git history and the audit archive. The upstream revisions, licenses, and study references are documented with the exported source. [Provenance](../PROVENANCE.md) · [License notices](../NOTICE)
 
 The public fixtures include Ethereum chain-state examples and synthetic inputs for the centralized exchange and prediction market adapters. The exchange capture files and per-case venue outputs from the original audit stay in the development archive. The public archive keeps aggregate development measurements with their context. [Fixture sources](../audit/snapshots/README.md) · [Reproduction guide](../audit/README.md)
 

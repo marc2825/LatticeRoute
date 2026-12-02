@@ -118,7 +118,7 @@ cargo build --locked --release -p latticeroute-cli
 
 Use the current wheel and a fresh output directory. The prediction benchmark independently enumerates whole-lot quantities for each synthetic case. The deadline benchmark checks every returned candidate with the common judge and preserves the number of no-candidate results and hard process timeouts. The reconnect replay validates both exchange timestamp skew and the receive clock. [Phase 9 verification](../docs/phase9.md) · [Recorded summary](recorded/phase9-summary.json)
 
-The live commands below use public data. The Polymarket batch `POST /books` is a market-data query. The OKX recorder sends subscriptions and heartbeats and uses a local test disconnect to exercise automatic resubscription. Fresh captures will have different data. [Fixture provenance](snapshots/README.md#polymarket-binary-order-books)
+The first command below normalizes the synthetic prediction books offline. Pass `--capture MARKET_ID ...` to fetch fee-free binary books from Polymarket instead. Its batch `POST /books` is a market-data query. The other commands use public data. The OKX recorder sends subscriptions and heartbeats, and `--test-disconnect-after N` closes the first connection after `N` book updates to exercise automatic resubscription. Fresh captures will have different data. [Fixture provenance](snapshots/README.md#polymarket-binary-order-books)
 
 ```bash
 python3 audit/snapshots/prediction_books.py > /tmp/synthetic-prediction-books.json
