@@ -1,0 +1,268 @@
+{
+  "book_streams": [
+    {
+      "advancing_updates": 30,
+      "gap_rejected": true,
+      "instrument": "ETH-USDT",
+      "matching_sequences": 7,
+      "median_apply_ns": 998810.0,
+      "rational_quotes_matched": 6,
+      "resync_ns": 1950143
+    },
+    {
+      "advancing_updates": 30,
+      "gap_rejected": true,
+      "instrument": "SOL-USDT",
+      "matching_sequences": 7,
+      "median_apply_ns": 819820.5,
+      "rational_quotes_matched": 6,
+      "resync_ns": 1953617
+    }
+  ],
+  "fork": {
+    "adopted_blocks": 1,
+    "canonical_state_matched": true,
+    "discarded_blocks": 1,
+    "execution_height": 25261942,
+    "median_load_ns": 3173988.5,
+    "median_offline_fork_sync_ns": 4476030.0,
+    "modeled_orphan_market": true,
+    "repetitions": 12
+  },
+  "quote_budgets": [
+    {
+      "case": "scale-1000-mixed-book",
+      "cold": {
+        "cache_hits": 41,
+        "candidate_paths": 1,
+        "quote_requests": 128,
+        "score": 459251,
+        "search_build_ns": 79897,
+        "status": "quote_limit",
+        "verify_ns": 15428,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 128,
+      "warm": {
+        "cache_hits": 88,
+        "candidate_paths": 1,
+        "quote_requests": 128,
+        "score": 459251,
+        "search_build_ns": 68146,
+        "status": "quote_limit",
+        "verify_ns": 50016,
+        "warm_attempted": true,
+        "warm_feasible": true
+      }
+    },
+    {
+      "case": "scale-1000-mixed-book",
+      "cold": {
+        "cache_hits": 214,
+        "candidate_paths": 3,
+        "quote_requests": 512,
+        "score": 561378,
+        "search_build_ns": 157478,
+        "status": "quote_limit",
+        "verify_ns": 15531,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 512,
+      "warm": {
+        "cache_hits": 422,
+        "candidate_paths": 3,
+        "quote_requests": 512,
+        "score": 561378,
+        "search_build_ns": 114209,
+        "status": "quote_limit",
+        "verify_ns": 15528,
+        "warm_attempted": true,
+        "warm_feasible": false
+      }
+    },
+    {
+      "case": "scale-1000-mixed-book",
+      "cold": {
+        "cache_hits": 966,
+        "candidate_paths": 6,
+        "quote_requests": 2048,
+        "score": 755275,
+        "search_build_ns": 476731,
+        "status": "quote_limit",
+        "verify_ns": 16490,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 2048,
+      "warm": {
+        "cache_hits": 1818,
+        "candidate_paths": 6,
+        "quote_requests": 2048,
+        "score": 755275,
+        "search_build_ns": 320422,
+        "status": "quote_limit",
+        "verify_ns": 15019,
+        "warm_attempted": true,
+        "warm_feasible": false
+      }
+    },
+    {
+      "case": "scale-1000-mixed-book",
+      "cold": {
+        "cache_hits": 2874,
+        "candidate_paths": 10,
+        "quote_requests": 7601,
+        "score": 744099,
+        "search_build_ns": 1960664,
+        "status": "candidate_found",
+        "verify_ns": 181267,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 12000,
+      "warm": {
+        "cache_hits": 7277,
+        "candidate_paths": 10,
+        "quote_requests": 7608,
+        "score": 744099,
+        "search_build_ns": 1205147,
+        "status": "candidate_found",
+        "verify_ns": 16009,
+        "warm_attempted": true,
+        "warm_feasible": true
+      }
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold": {
+        "cache_hits": 41,
+        "candidate_paths": 1,
+        "quote_requests": 128,
+        "score": 459251,
+        "search_build_ns": 145172,
+        "status": "quote_limit",
+        "verify_ns": 418283,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 128,
+      "warm": {
+        "cache_hits": 88,
+        "candidate_paths": 1,
+        "quote_requests": 128,
+        "score": 459251,
+        "search_build_ns": 117526,
+        "status": "quote_limit",
+        "verify_ns": 950645,
+        "warm_attempted": true,
+        "warm_feasible": true
+      }
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold": {
+        "cache_hits": 165,
+        "candidate_paths": 2,
+        "quote_requests": 454,
+        "score": 717986,
+        "search_build_ns": 216342,
+        "status": "candidate_found",
+        "verify_ns": 174198,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 512,
+      "warm": {
+        "cache_hits": 381,
+        "candidate_paths": 2,
+        "quote_requests": 456,
+        "score": 717986,
+        "search_build_ns": 161877,
+        "status": "candidate_found",
+        "verify_ns": 310088,
+        "warm_attempted": true,
+        "warm_feasible": true
+      }
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold": {
+        "cache_hits": 538,
+        "candidate_paths": 4,
+        "quote_requests": 1468,
+        "score": 752817,
+        "search_build_ns": 478527,
+        "status": "candidate_found",
+        "verify_ns": 170011,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 2048,
+      "warm": {
+        "cache_hits": 1294,
+        "candidate_paths": 4,
+        "quote_requests": 1469,
+        "score": 752817,
+        "search_build_ns": 366711,
+        "status": "candidate_found",
+        "verify_ns": 194169,
+        "warm_attempted": true,
+        "warm_feasible": false
+      }
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold": {
+        "cache_hits": 1177,
+        "candidate_paths": 7,
+        "quote_requests": 5643,
+        "score": 738849,
+        "search_build_ns": 1854532,
+        "status": "candidate_found",
+        "verify_ns": 443019,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "max_quotes": 12000,
+      "warm": {
+        "cache_hits": 5389,
+        "candidate_paths": 7,
+        "quote_requests": 5644,
+        "score": 738849,
+        "search_build_ns": 1566983,
+        "status": "candidate_found",
+        "verify_ns": 238587,
+        "warm_attempted": true,
+        "warm_feasible": false
+      }
+    }
+  ],
+  "subprocess_deadlines_ms": {
+    "10": {
+      "counts": {
+        "market-direct": {
+          "timeout": 1,
+          "verified": 13
+        },
+        "market-search": {
+          "timeout": 1,
+          "verified": 13
+        }
+      },
+      "results_sha256": "11341ec076f77a8c9a1ba549164246e81099e6459dbcae836af676acd95b3f0d"
+    },
+    "2000": {
+      "counts": {
+        "market-direct": {
+          "verified": 14
+        },
+        "market-search": {
+          "verified": 14
+        }
+      },
+      "results_sha256": "de4e71306a5974b798db017334793d679fcc7f6c3a08d93264b33e0e6763240a"
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "deadline_api": [
+    {
+      "case": "scale-1000-mixed-book",
+      "cold_scores": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cold_statuses": {
+        "time_limit": 5
+      },
+      "median_call_ns": 21603,
+      "median_search_build_ns": 0,
+      "median_verify_ns": 0,
+      "retained_at_zero_ms": 744099,
+      "time_limit_ms": 0
+    },
+    {
+      "case": "scale-1000-mixed-book",
+      "cold_scores": [
+        755275,
+        755275,
+        755275,
+        755275,
+        755275
+      ],
+      "cold_statuses": {
+        "time_limit": 5
+      },
+      "median_call_ns": 1041624,
+      "median_search_build_ns": 972839,
+      "median_verify_ns": 27906,
+      "retained_at_zero_ms": 744099,
+      "time_limit_ms": 1
+    },
+    {
+      "case": "scale-1000-mixed-book",
+      "cold_scores": [
+        755275,
+        755275,
+        755275,
+        755275,
+        755275
+      ],
+      "cold_statuses": {
+        "candidate_found": 5
+      },
+      "median_call_ns": 2080307,
+      "median_search_build_ns": 1995948,
+      "median_verify_ns": 46594,
+      "retained_at_zero_ms": 744099,
+      "time_limit_ms": 5
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold_scores": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cold_statuses": {
+        "time_limit": 5
+      },
+      "median_call_ns": 53338,
+      "median_search_build_ns": 0,
+      "median_verify_ns": 0,
+      "retained_at_zero_ms": 738849,
+      "time_limit_ms": 0
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold_scores": [
+        752817,
+        752817,
+        752817,
+        752817,
+        752817
+      ],
+      "cold_statuses": {
+        "time_limit": 5
+      },
+      "median_call_ns": 1068571,
+      "median_search_build_ns": 707488,
+      "median_verify_ns": 291312,
+      "retained_at_zero_ms": 738849,
+      "time_limit_ms": 1
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold_scores": [
+        752817,
+        752817,
+        752817,
+        752817,
+        752817
+      ],
+      "cold_statuses": {
+        "candidate_found": 5
+      },
+      "median_call_ns": 2557679,
+      "median_search_build_ns": 1925167,
+      "median_verify_ns": 428924,
+      "retained_at_zero_ms": 738849,
+      "time_limit_ms": 5
+    },
+    {
+      "case": "ethereum-2024",
+      "cold_scores": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cold_statuses": {
+        "time_limit": 5
+      },
+      "median_call_ns": 25586,
+      "median_search_build_ns": 0,
+      "median_verify_ns": 0,
+      "retained_at_zero_ms": 5141603395,
+      "time_limit_ms": 0
+    },
+    {
+      "case": "ethereum-2024",
+      "cold_scores": [
+        5141603395,
+        5141603395,
+        5141603395,
+        5141603395,
+        5141603395
+      ],
+      "cold_statuses": {
+        "candidate_found": 5
+      },
+      "median_call_ns": 386168,
+      "median_search_build_ns": 362840,
+      "median_verify_ns": 3359,
+      "retained_at_zero_ms": 5141603395,
+      "time_limit_ms": 1
+    },
+    {
+      "case": "ethereum-2024",
+      "cold_scores": [
+        5141603395,
+        5141603395,
+        5141603395,
+        5141603395,
+        5141603395
+      ],
+      "cold_statuses": {
+        "candidate_found": 5
+      },
+      "median_call_ns": 351635,
+      "median_search_build_ns": 332189,
+      "median_verify_ns": 2924,
+      "retained_at_zero_ms": 5141603395,
+      "time_limit_ms": 5
+    },
+    {
+      "case": "ethereum-2026",
+      "cold_scores": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cold_statuses": {
+        "time_limit": 5
+      },
+      "median_call_ns": 12920,
+      "median_search_build_ns": 0,
+      "median_verify_ns": 0,
+      "retained_at_zero_ms": 3327462012,
+      "time_limit_ms": 0
+    },
+    {
+      "case": "ethereum-2026",
+      "cold_scores": [
+        3327462012,
+        3327462012,
+        3327462012,
+        3327462012,
+        3327462012
+      ],
+      "cold_statuses": {
+        "candidate_found": 5
+      },
+      "median_call_ns": 354522,
+      "median_search_build_ns": 333652,
+      "median_verify_ns": 3518,
+      "retained_at_zero_ms": 3327462012,
+      "time_limit_ms": 1
+    },
+    {
+      "case": "ethereum-2026",
+      "cold_scores": [
+        3327462012,
+        3327462012,
+        3327462012,
+        3327462012,
+        3327462012
+      ],
+      "cold_statuses": {
+        "candidate_found": 5
+      },
+      "median_call_ns": 354445,
+      "median_search_build_ns": 334445,
+      "median_verify_ns": 3059,
+      "retained_at_zero_ms": 3327462012,
+      "time_limit_ms": 5
+    }
+  ],
+  "ethereum": {
+    "delta_bytes": 21060,
+    "first_block": 26543072,
+    "full_snapshot_bytes": 3992389,
+    "last_block": 26543133,
+    "median_sync_ns": 2712605,
+    "observed_seconds": 720,
+    "reorganizations": 0,
+    "state_matches": 61,
+    "transitions": 61
+  },
+  "okx": {
+    "1500": {
+      "aligned_generations": 2,
+      "connections": 2,
+      "events": 265,
+      "forced_disconnect_to_aligned_ms": 398,
+      "largest_observed_future_offset_ms": 1206,
+      "largest_observed_skew_ms": 301,
+      "outcomes": {
+        "aligned": 257,
+        "book timestamps are too far apart": 2,
+        "waiting for both books in the current connection": 6
+      }
+    },
+    "250": {
+      "aligned_generations": 1,
+      "connections": 2,
+      "events": 265,
+      "forced_disconnect_to_aligned_ms": 3757,
+      "largest_observed_future_offset_ms": 1206,
+      "largest_observed_skew_ms": 301,
+      "outcomes": {
+        "aligned": 199,
+        "book timestamps are outside the freshness window": 58,
+        "book timestamps are too far apart": 2,
+        "waiting for both books in the current connection": 6
+      }
+    }
+  },
+  "prediction": {
+    "cases": 28,
+    "comparison": {
+      "left_only": 0,
+      "loss": 0,
+      "neither": 0,
+      "right_only": 0,
+      "tie": 17,
+      "win": 11
+    },
+    "counts": {
+      "complete-set": {
+        "verified": 28
+      },
+      "one-lot": {
+        "verified": 28
+      }
+    },
+    "native_no_trade": {
+      "public": 16,
+      "synthetic": 1
+    },
+    "reference_matches": {
+      "public": 32,
+      "synthetic": 24
+    },
+    "results_sha256": "7d7a3def180e846f85402f4d6f23dd0f756310ba3f71b97412825f87571e84f4"
+  },
+  "publication_scope": "Development measurements. The public summary includes aggregate findings and omits per-case market outputs and venue metadata derived from the withheld exchange captures.",
+  "rpc_cross_check": [
+    {
+      "checks": [
+        {
+          "elapsed_ns": 3601284138,
+          "height": 26543072,
+          "snapshot_sha256": "7b4a59a8b8f89e6135c1995f1a2041285d8e33b0c8a6aa1f85090b7ee0712dcf"
+        },
+        {
+          "elapsed_ns": 2866076568,
+          "height": 26543133,
+          "snapshot_sha256": "4c9fff806f597f99a9fe231e26f3723b13ae3fbcede496e1afe1ed8c5aec79d8"
+        }
+      ],
+      "provider": "https://ethereum-rpc.publicnode.com"
+    },
+    {
+      "checks": [
+        {
+          "elapsed_ns": 7671868643,
+          "height": 26543072,
+          "snapshot_sha256": "7b4a59a8b8f89e6135c1995f1a2041285d8e33b0c8a6aa1f85090b7ee0712dcf"
+        },
+        {
+          "elapsed_ns": 6719091044,
+          "height": 26543133,
+          "snapshot_sha256": "4c9fff806f597f99a9fe231e26f3723b13ae3fbcede496e1afe1ed8c5aec79d8"
+        }
+      ],
+      "provider": "https://eth.drpc.org"
+    }
+  ],
+  "subprocess_deadlines": {
+    "10": {
+      "counts": {
+        "full": {
+          "timeout": 1,
+          "verified": 5
+        },
+        "staged-4ms": {
+          "timeout": 1,
+          "verified": 5
+        }
+      },
+      "results_sha256": "3938cd8a3d6866f106efd75f33578b7aaf63c180cef32c7024f136e1fdfb32e7"
+    },
+    "35": {
+      "counts": {
+        "full": {
+          "verified": 6
+        },
+        "staged-4ms": {
+          "no_candidate": 1,
+          "verified": 5
+        }
+      },
+      "results_sha256": "37578fe99d0130f0a4be7d82619897fac112c67b3a22d630a163c9f7e63da060"
+    }
+  }
+}

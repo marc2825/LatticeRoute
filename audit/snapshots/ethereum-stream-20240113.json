@@ -1,0 +1,318 @@
+{
+  "network": "ethereum:1",
+  "provider": "https://eth.drpc.org",
+  "streams": [
+    {
+      "checkpoint": {
+        "hash": "0xc541cfa2072f3d254c010e01a4c1afe887ee65f12bd9a79cb281a283c6baef64",
+        "height": 19000100,
+        "parent_hash": "0x21b4f84c8f6aa18ffc2f434e43e64f116de5632e70aae542ac73fb8878a2db41"
+      },
+      "frames": [
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0xc541cfa2072f3d254c010e01a4c1afe887ee65f12bd9a79cb281a283c6baef64",
+            "revision": "ethereum:1:0x75c26a2e360cec75e0b77a84c933a181ecb7bda0b57ed116e16c57a5b2f4435a",
+            "updates": [
+              {
+                "change": {
+                  "kind": "constant_product",
+                  "reserves": [
+                    "0x2cfc360c9982",
+                    "0x413cb6c56051994d31d"
+                  ]
+                },
+                "pool": 2
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0x75c26a2e360cec75e0b77a84c933a181ecb7bda0b57ed116e16c57a5b2f4435a",
+            "height": 19000101,
+            "parent_hash": "0xc541cfa2072f3d254c010e01a4c1afe887ee65f12bd9a79cb281a283c6baef64"
+          },
+          "incremental_calls": {
+            "eth_call": 7,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "811e3e3314dd13f40ccdb80bd3d35870ce0c1bd83f29cccc1f477c51efa46b93",
+          "updates": 1
+        },
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0x75c26a2e360cec75e0b77a84c933a181ecb7bda0b57ed116e16c57a5b2f4435a",
+            "revision": "ethereum:1:0xfe16d83c7fa4a483f6a744d1fc4330519eb6195ab36d484c1d842d7798367c64",
+            "updates": [
+              {
+                "change": {
+                  "kind": "constant_product",
+                  "reserves": [
+                    "0x5f75f8593f4",
+                    "0x8a8aa1975ae160cfa9"
+                  ]
+                },
+                "pool": 0
+              },
+              {
+                "change": {
+                  "kind": "concentrated",
+                  "state": {
+                    "balances": [
+                      "0x6160f17f7fd0",
+                      "0x264b5d10cdb0234fdbc"
+                    ],
+                    "liquidity": "0x9746603f4470ccff",
+                    "sqrt_price_x96": "0x4cf62a7705bb79a378071cb8a732",
+                    "tick": 197779
+                  }
+                },
+                "pool": 4
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0xfe16d83c7fa4a483f6a744d1fc4330519eb6195ab36d484c1d842d7798367c64",
+            "height": 19000102,
+            "parent_hash": "0x75c26a2e360cec75e0b77a84c933a181ecb7bda0b57ed116e16c57a5b2f4435a"
+          },
+          "incremental_calls": {
+            "eth_call": 19,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "b984bed283c3a9d2781f7ac0b6de8add273477ff615a06a26b99c72ad66e4174",
+          "updates": 2
+        },
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0xfe16d83c7fa4a483f6a744d1fc4330519eb6195ab36d484c1d842d7798367c64",
+            "revision": "ethereum:1:0xf31b070cfe8a04662041b83875f7ce04c395829bce71d82a29e436a3432302f2",
+            "updates": [
+              {
+                "change": {
+                  "kind": "concentrated",
+                  "state": {
+                    "balances": [
+                      "0x6160f930e219",
+                      "0x264b51f25e887144dbc"
+                    ],
+                    "liquidity": "0x9746603f4470ccff",
+                    "sqrt_price_x96": "0x4cf62949f6299d3d0f7d8dbf0d46",
+                    "tick": 197779
+                  }
+                },
+                "pool": 4
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0xf31b070cfe8a04662041b83875f7ce04c395829bce71d82a29e436a3432302f2",
+            "height": 19000103,
+            "parent_hash": "0xfe16d83c7fa4a483f6a744d1fc4330519eb6195ab36d484c1d842d7798367c64"
+          },
+          "incremental_calls": {
+            "eth_call": 16,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "2a6118d35a9913e05a70f26212e90c8fea37fa300f615048b8ce7e1be839db8c",
+          "updates": 1
+        },
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0xf31b070cfe8a04662041b83875f7ce04c395829bce71d82a29e436a3432302f2",
+            "revision": "ethereum:1:0x00d71349fbeeda1da40e6c2671ebeeba0a978f72d65473ed150f6c96e6e19e20",
+            "updates": [
+              {
+                "change": {
+                  "kind": "concentrated",
+                  "state": {
+                    "balances": [
+                      "0x614aba7593e2",
+                      "0x266b82713d764740319"
+                    ],
+                    "liquidity": "0x9746603f4470ccff",
+                    "sqrt_price_x96": "0x4cf9906e7373aa4a7e4790e61912",
+                    "tick": 197783
+                  }
+                },
+                "pool": 4
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0x00d71349fbeeda1da40e6c2671ebeeba0a978f72d65473ed150f6c96e6e19e20",
+            "height": 19000104,
+            "parent_hash": "0xf31b070cfe8a04662041b83875f7ce04c395829bce71d82a29e436a3432302f2"
+          },
+          "incremental_calls": {
+            "eth_call": 16,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "efeeeaa4d2d04f8a38debc7f28f813d11e8f66bc05d7ceb183e48b2b7dc96e9a",
+          "updates": 1
+        }
+      ]
+    },
+    {
+      "checkpoint": {
+        "hash": "0x33c9dbb00f7eacfb468fa375faaaa90caf3629702b0ad0274564534dfc809fea",
+        "height": 19000400,
+        "parent_hash": "0xd7b186789552d8b805384157722a970be8c42f9838cd114171c1915cff46a6c5"
+      },
+      "frames": [
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0x33c9dbb00f7eacfb468fa375faaaa90caf3629702b0ad0274564534dfc809fea",
+            "revision": "ethereum:1:0x162bbc5ea242b0c41ff9d9fafb21d259ce3fe9d4e870fbb5acc8509146e30cd6",
+            "updates": [
+              {
+                "change": {
+                  "kind": "constant_product",
+                  "reserves": [
+                    "0x2cfc9ae6fafd",
+                    "0x413c45261504eec1fa9"
+                  ]
+                },
+                "pool": 2
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0x162bbc5ea242b0c41ff9d9fafb21d259ce3fe9d4e870fbb5acc8509146e30cd6",
+            "height": 19000401,
+            "parent_hash": "0x33c9dbb00f7eacfb468fa375faaaa90caf3629702b0ad0274564534dfc809fea"
+          },
+          "incremental_calls": {
+            "eth_call": 7,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "a83e604928077b71de25febab73fe61eb4c213ed02b86747b4dbf868e0ea52a9",
+          "updates": 1
+        },
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0x162bbc5ea242b0c41ff9d9fafb21d259ce3fe9d4e870fbb5acc8509146e30cd6",
+            "revision": "ethereum:1:0x9bc797b1089f86544adeae0c78f61ba7b95a8a494ec7cb4ca7d803862fd253df",
+            "updates": [
+              {
+                "change": {
+                  "kind": "constant_product",
+                  "reserves": [
+                    "0x2cfc9f60a20c",
+                    "0x413c3eb1111e05232ef"
+                  ]
+                },
+                "pool": 2
+              },
+              {
+                "change": {
+                  "kind": "concentrated",
+                  "state": {
+                    "balances": [
+                      "0x6100110304ac",
+                      "0x26d85d9f6c9a532c7e3"
+                    ],
+                    "liquidity": "0x9731af8d7f8b3c2d",
+                    "sqrt_price_x96": "0x4d050913055bf580f0578c8979aa",
+                    "tick": 197794
+                  }
+                },
+                "pool": 4
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0x9bc797b1089f86544adeae0c78f61ba7b95a8a494ec7cb4ca7d803862fd253df",
+            "height": 19000402,
+            "parent_hash": "0x162bbc5ea242b0c41ff9d9fafb21d259ce3fe9d4e870fbb5acc8509146e30cd6"
+          },
+          "incremental_calls": {
+            "eth_call": 19,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "fc8a5c66d5c790bfc7dbf04eaf23416027531c1e17be528fd03cb881921d62a9",
+          "updates": 2
+        },
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0x9bc797b1089f86544adeae0c78f61ba7b95a8a494ec7cb4ca7d803862fd253df",
+            "revision": "ethereum:1:0x4c689c8df3d043a70c0d00d61dabcce689b623ea1b746c29cd820cbc539d1085",
+            "updates": [
+              {
+                "change": {
+                  "kind": "constant_product",
+                  "reserves": [
+                    "0x2cfca0e51f2c",
+                    "0x413c3c7f68f27ac0b62"
+                  ]
+                },
+                "pool": 2
+              }
+            ]
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0x4c689c8df3d043a70c0d00d61dabcce689b623ea1b746c29cd820cbc539d1085",
+            "height": 19000403,
+            "parent_hash": "0x9bc797b1089f86544adeae0c78f61ba7b95a8a494ec7cb4ca7d803862fd253df"
+          },
+          "incremental_calls": {
+            "eth_call": 7,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "d12747ab9cc5a7d0bcc15e2156bda248564356da321415a24d7c9e2fec15d79f",
+          "updates": 1
+        },
+        {
+          "delta": {
+            "base_revision": "ethereum:1:0x4c689c8df3d043a70c0d00d61dabcce689b623ea1b746c29cd820cbc539d1085",
+            "revision": "ethereum:1:0xf0bbb8c7507f8278e20b4e6b341859316ab893c4021913617b9e22cf9aeb7564",
+            "updates": []
+          },
+          "full_state_calls": {
+            "eth_call": 40
+          },
+          "header": {
+            "hash": "0xf0bbb8c7507f8278e20b4e6b341859316ab893c4021913617b9e22cf9aeb7564",
+            "height": 19000404,
+            "parent_hash": "0x4c689c8df3d043a70c0d00d61dabcce689b623ea1b746c29cd820cbc539d1085"
+          },
+          "incremental_calls": {
+            "eth_call": 4,
+            "eth_getBlockByNumber": 1,
+            "eth_getLogs": 1
+          },
+          "snapshot_sha256": "847bc710dc2c5b5945c1a27e954aec2e04dd974a7ce5c0af098d4b183c12c648",
+          "updates": 0
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

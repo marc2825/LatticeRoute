@@ -1,0 +1,165 @@
+{
+  "attempts": 114,
+  "book": {
+    "base_decimals": 3,
+    "captures": 2,
+    "delta_bytes": 1685,
+    "level_edits": 0,
+    "quote_decimals": 5,
+    "side_replacements": 2,
+    "snapshot_bytes": 1639,
+    "verified_quotes": 16
+  },
+  "cases": 38,
+  "comparisons": {
+    "market-adaptive": {
+      "left_only": 0,
+      "loss": 0,
+      "neither": 0,
+      "right_only": 0,
+      "tie": 18,
+      "win": 20
+    },
+    "market-search": {
+      "left_only": 0,
+      "loss": 0,
+      "neither": 0,
+      "right_only": 0,
+      "tie": 18,
+      "win": 20
+    }
+  },
+  "counts": {
+    "market-adaptive": {
+      "verified": 38
+    },
+    "market-direct": {
+      "verified": 38
+    },
+    "market-search": {
+      "verified": 38
+    }
+  },
+  "ethereum": {
+    "blocks": 8,
+    "delta_bytes": 2937,
+    "full_state_calls": 320,
+    "incremental_calls": 111,
+    "median_offline_sync_ns": 2703830.0,
+    "snapshot_bytes": 497920
+  },
+  "exact": {
+    "cases": 12,
+    "matches": 12,
+    "max_gap": 0
+  },
+  "results_sha256": "c61c51e23f626f72014f562a01e48cd4e4907c41066aa7b9e4a139b62775a740",
+  "scaling": {
+    "scale-1000-mixed-book": {
+      "market-adaptive": {
+        "execution_charges": {
+          "fixed": "0x2f8",
+          "gas": "0x28",
+          "gas_units": "0x5ff28",
+          "total": "0x320"
+        },
+        "integer_gap": "148051132",
+        "judge_wall_ns": 829011,
+        "order_books_used": 0,
+        "peak_rss_kib": 6400,
+        "pools_used": 7,
+        "routes_used": 3,
+        "score": "744099",
+        "solver_wall_ns": 5559973,
+        "status": "verified"
+      },
+      "market-direct": {
+        "execution_charges": {
+          "fixed": "0xc8",
+          "gas": "0x8",
+          "gas_units": "0x12cc8",
+          "total": "0xd0"
+        },
+        "integer_gap": "148335980",
+        "judge_wall_ns": 1418102,
+        "order_books_used": 0,
+        "peak_rss_kib": 4960,
+        "pools_used": 1,
+        "routes_used": 1,
+        "score": "459251",
+        "solver_wall_ns": 3230130,
+        "status": "verified"
+      },
+      "market-search": {
+        "execution_charges": {
+          "fixed": "0x2f8",
+          "gas": "0x28",
+          "gas_units": "0x5ff28",
+          "total": "0x320"
+        },
+        "integer_gap": "148051132",
+        "judge_wall_ns": 804897,
+        "order_books_used": 0,
+        "peak_rss_kib": 6400,
+        "pools_used": 7,
+        "routes_used": 3,
+        "score": "744099",
+        "solver_wall_ns": 5540269,
+        "status": "verified"
+      }
+    },
+    "scale-10000-mixed-book": {
+      "market-adaptive": {
+        "execution_charges": {
+          "fixed": "0x190",
+          "gas": "0x13",
+          "gas_units": "0x2cec0",
+          "total": "0x1a3"
+        },
+        "integer_gap": "440715777",
+        "judge_wall_ns": 7810816,
+        "order_books_used": 1,
+        "peak_rss_kib": 16156,
+        "pools_used": 3,
+        "routes_used": 2,
+        "score": "781462",
+        "solver_wall_ns": 17628618,
+        "status": "verified"
+      },
+      "market-direct": {
+        "execution_charges": {
+          "fixed": "0xc8",
+          "gas": "0x8",
+          "gas_units": "0x12cc8",
+          "total": "0xd0"
+        },
+        "integer_gap": "440805165",
+        "judge_wall_ns": 11992173,
+        "order_books_used": 0,
+        "peak_rss_kib": 15996,
+        "pools_used": 1,
+        "routes_used": 1,
+        "score": "692074",
+        "solver_wall_ns": 15999716,
+        "status": "verified"
+      },
+      "market-search": {
+        "execution_charges": {
+          "fixed": "0x190",
+          "gas": "0x13",
+          "gas_units": "0x2cec0",
+          "total": "0x1a3"
+        },
+        "integer_gap": "440715777",
+        "judge_wall_ns": 8084971,
+        "order_books_used": 1,
+        "peak_rss_kib": 16156,
+        "pools_used": 3,
+        "routes_used": 2,
+        "score": "781462",
+        "solver_wall_ns": 18207708,
+        "status": "verified"
+      }
+    }
+  }
+}

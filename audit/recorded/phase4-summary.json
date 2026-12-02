@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    19000100,
+    19000400
+  ],
+  "delta": {
+    "delta_json_bytes": 1186,
+    "snapshot_json_bytes": 62239,
+    "tick_removals": 0,
+    "tick_upserts": 2,
+    "updated_pools": 6,
+    "window_replacements": 0
+  },
+  "environment": {
+    "build": "release",
+    "cpu": "Intel Core i7-12700F",
+    "date_jst": "2026-12-02",
+    "rust": "1.95.0"
+  },
+  "fixture_sha256": {
+    "ethereum-v2-19000100.json": "fa0cdc64537ff18ec8732c96154da3470ff3f9d308b67fbf6dca8f7631b6b911",
+    "ethereum-v2-19000400.json": "8f88edeb593d460eb941ac89a8269af88318f115171395732c1f27d6d5ef32ee",
+    "ethereum-v3-19000100.json": "9d76ee9a841eeb7bab774126dab0216ca34a4a5f0989d3f98a0100713610da84",
+    "ethereum-v3-19000400.json": "330e2821efc88d3048bb753de62d192410d886b3153e3e991cf63960ad8b7354"
+  },
+  "paired_outputs": {
+    "both_verified": 16,
+    "different_pool": 0,
+    "historical_more": 4,
+    "max_absolute_difference_bps_of_historical": 5.6845,
+    "same_output": 9,
+    "synthetic_more": 3
+  },
+  "performance": {
+    "historical": {
+      "cases": 16,
+      "median_native_judge_ns": 14093.0,
+      "median_native_solve_ns": 16311.5,
+      "median_solver_peak_rss_kib": 4160.0,
+      "median_subprocess_judge_ns": 320991.0,
+      "median_subprocess_solve_ns": 1871918.5,
+      "repetitions_per_case": 128,
+      "total_initialized_ticks_crossed": 40,
+      "verified": 16
+    },
+    "synthetic_flat": {
+      "cases": 16,
+      "median_native_judge_ns": 2146.0,
+      "median_native_solve_ns": 3836.0,
+      "median_solver_peak_rss_kib": 3680.0,
+      "median_subprocess_judge_ns": 51993.5,
+      "median_subprocess_solve_ns": 1307143.5,
+      "repetitions_per_case": 128,
+      "total_initialized_ticks_crossed": 0,
+      "verified": 16
+    }
+  },
+  "reference_max_ticks_crossed": 11,
+  "reference_quotes": 32,
+  "results_sha256": "ee40c02a9ff7247562a43f649a75b2581c19c4fccf15c8be2d3a6dc9588ec1dd",
+  "subprocess_settings": {
+    "jobs": 1,
+    "platform": {
+      "machine": "x86_64",
+      "python": "3.12.3",
+      "system": "Linux"
+    },
+    "time_limit_ms": 2000
+  }
+}

@@ -1,0 +1,45 @@
+# Local credentials and tool configuration
+/.agents/
+/.aws/
+/.codex/
+/.direnv/
+/.gnupg/
+/.kube/
+/.ssh/
+.env
+.env.*
+!.env.example
+.envrc
+.netrc
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build products and local environments
+target/
+/.venv*/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.whl
+.DS_Store
+
+# Local runs and reports
+/audit/results/
+/benchmarks/results/
+evaluation-seeds*.json
+*.log
+*.log.*
+/audit/original/
+/audit/snapshots/kraken-ethusd-depth-*.json
+/audit/snapshots/okx-books-*.json.gz
+/audit/snapshots/okx-reconnect-*.jsonl.gz
+/audit/snapshots/polymarket-books-*.json.gz

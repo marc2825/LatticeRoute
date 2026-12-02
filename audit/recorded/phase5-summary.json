@@ -1,0 +1,252 @@
+{
+  "cases": 48,
+  "comparisons": {
+    "market-adaptive": {
+      "left_only": 0,
+      "loss": 0,
+      "neither": 0,
+      "right_only": 0,
+      "tie": 29,
+      "win": 19
+    },
+    "market-search": {
+      "left_only": 0,
+      "loss": 0,
+      "neither": 0,
+      "right_only": 0,
+      "tie": 29,
+      "win": 19
+    }
+  },
+  "concentrated_tick_search": {
+    "all_verdicts_equal": true,
+    "historical_cases": 16,
+    "median_across_historical": {
+      "phase4": {
+        "judge_ns_median": 14147.5,
+        "solve_ns_median": 15614.0
+      },
+      "phase5": {
+        "judge_ns_median": 12774.5,
+        "solve_ns_median": 13495.0
+      }
+    },
+    "repetitions_per_case": 1024,
+    "runs": 2
+  },
+  "counts": {
+    "market-adaptive": {
+      "verified": 48
+    },
+    "market-direct": {
+      "verified": 48
+    },
+    "market-search": {
+      "verified": 48
+    }
+  },
+  "environment": {
+    "cpu": "Intel Core i7-12700F",
+    "date_jst": "2026-12-02",
+    "jobs": 1,
+    "linux_arch": "x86_64",
+    "python": "3.12.3",
+    "rust": "1.95.0",
+    "time_limit_ms": 2000
+  },
+  "exact": {
+    "cases": 18,
+    "matching": 18,
+    "max_gap": 0
+  },
+  "historical_comparison": {
+    "tie": 17,
+    "win": 5
+  },
+  "results_sha256": "566a4368c2d0c56cb0e777531d3ed499ffdeb7f46694cd21dfe8af3db0db6d31",
+  "scaling": {
+    "scale-100-constant_product": {
+      "market-adaptive": {
+        "judge_wall_ns": 133786,
+        "peak_rss_kib": 4000,
+        "score": "784912",
+        "solver_wall_ns": 3649820,
+        "status": "verified"
+      },
+      "market-direct": {
+        "judge_wall_ns": 125845,
+        "peak_rss_kib": 3840,
+        "score": "458505",
+        "solver_wall_ns": 2098235,
+        "status": "verified"
+      },
+      "market-search": {
+        "judge_wall_ns": 134013,
+        "peak_rss_kib": 4480,
+        "score": "723823",
+        "solver_wall_ns": 2904755,
+        "status": "verified"
+      }
+    },
+    "scale-100-mixed": {
+      "market-adaptive": {
+        "judge_wall_ns": 139719,
+        "peak_rss_kib": 4640,
+        "score": "723823",
+        "solver_wall_ns": 3189741,
+        "status": "verified"
+      },
+      "market-direct": {
+        "judge_wall_ns": 128476,
+        "peak_rss_kib": 3840,
+        "score": "459251",
+        "solver_wall_ns": 1508658,
+        "status": "verified"
+      },
+      "market-search": {
+        "judge_wall_ns": 122653,
+        "peak_rss_kib": 4640,
+        "score": "723823",
+        "solver_wall_ns": 2867889,
+        "status": "verified"
+      }
+    },
+    "scale-1000-constant_product": {
+      "market-adaptive": {
+        "judge_wall_ns": 894692,
+        "peak_rss_kib": 5120,
+        "score": "766661",
+        "solver_wall_ns": 5900916,
+        "status": "verified"
+      },
+      "market-direct": {
+        "judge_wall_ns": 1149797,
+        "peak_rss_kib": 4960,
+        "score": "458505",
+        "solver_wall_ns": 2818113,
+        "status": "verified"
+      },
+      "market-search": {
+        "judge_wall_ns": 960959,
+        "peak_rss_kib": 5920,
+        "score": "758959",
+        "solver_wall_ns": 5628950,
+        "status": "verified"
+      }
+    },
+    "scale-1000-mixed": {
+      "market-adaptive": {
+        "judge_wall_ns": 889532,
+        "peak_rss_kib": 5920,
+        "score": "758959",
+        "solver_wall_ns": 5533436,
+        "status": "verified"
+      },
+      "market-direct": {
+        "judge_wall_ns": 894502,
+        "peak_rss_kib": 4960,
+        "score": "459251",
+        "solver_wall_ns": 3229219,
+        "status": "verified"
+      },
+      "market-search": {
+        "judge_wall_ns": 881589,
+        "peak_rss_kib": 5920,
+        "score": "758959",
+        "solver_wall_ns": 6253022,
+        "status": "verified"
+      }
+    },
+    "scale-10000-constant_product": {
+      "market-adaptive": {
+        "judge_wall_ns": 9214958,
+        "peak_rss_kib": 15988,
+        "score": "778426",
+        "solver_wall_ns": 25512469,
+        "status": "verified"
+      },
+      "market-direct": {
+        "judge_wall_ns": 12325168,
+        "peak_rss_kib": 15680,
+        "score": "692074",
+        "solver_wall_ns": 21139852,
+        "status": "verified"
+      },
+      "market-search": {
+        "judge_wall_ns": 9016410,
+        "peak_rss_kib": 15992,
+        "score": "725256",
+        "solver_wall_ns": 22455022,
+        "status": "verified"
+      }
+    },
+    "scale-10000-mixed": {
+      "market-adaptive": {
+        "judge_wall_ns": 8847253,
+        "peak_rss_kib": 15996,
+        "score": "725256",
+        "solver_wall_ns": 20078766,
+        "status": "verified"
+      },
+      "market-direct": {
+        "judge_wall_ns": 8795037,
+        "peak_rss_kib": 15840,
+        "score": "692074",
+        "solver_wall_ns": 16365847,
+        "status": "verified"
+      },
+      "market-search": {
+        "judge_wall_ns": 8931095,
+        "peak_rss_kib": 15996,
+        "score": "725256",
+        "solver_wall_ns": 18753125,
+        "status": "verified"
+      }
+    }
+  },
+  "subprocess_attempts": 144,
+  "updates": {
+    "archived": {
+      "cases": 11,
+      "changed_pools": 6,
+      "cold": {
+        "cache_hits": 8158,
+        "median_search_wall_ns": 200426,
+        "quote_requests": 15467,
+        "warm_feasible": 0
+      },
+      "median_apply_wall_ns": 69575,
+      "rollback_same_score": 11,
+      "score_outcomes": {
+        "same": 11
+      },
+      "warm": {
+        "cache_hits": 8168,
+        "median_search_wall_ns": 202106,
+        "quote_requests": 15478,
+        "warm_feasible": 8
+      }
+    },
+    "sparse": {
+      "cases": 11,
+      "changed_pools": 1,
+      "cold": {
+        "cache_hits": 8838,
+        "median_search_wall_ns": 290291,
+        "quote_requests": 16007,
+        "warm_feasible": 0
+      },
+      "median_apply_wall_ns": 16045,
+      "rollback_same_score": 11,
+      "score_outcomes": {
+        "same": 11
+      },
+      "warm": {
+        "cache_hits": 9009,
+        "median_search_wall_ns": 210522,
+        "quote_requests": 16018,
+        "warm_feasible": 8
+      }
+    }
+  }
+}

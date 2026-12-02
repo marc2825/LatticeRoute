@@ -1,0 +1,35 @@
+[package]
+name = "latticeroute"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Integer replay and optimization for trade routing"
+
+[workspace]
+members = [
+    "audit/harness",
+    "bindings/python",
+    "crates/latticeroute-cli",
+    "vendor/routeviz/core",
+    "vendor/routeviz/cli",
+]
+resolver = "2"
+
+[features]
+dual = ["dep:rcompat-lbfgsb"]
+routeviz-baseline = ["dep:routeviz-core", "dep:alloy-primitives"]
+
+[dependencies]
+ruint = { version = "1.18", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+rcompat-lbfgsb = { version = "=0.3.0", optional = true }
+routeviz-core = { path = "vendor/routeviz/core", optional = true }
+alloy-primitives = { version = "1", optional = true }
+
+[dev-dependencies]
+serde_json = "1"
+
+[[example]]
+name = "optimize"
+required-features = ["dual"]

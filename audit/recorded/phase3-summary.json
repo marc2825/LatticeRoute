@@ -1,0 +1,301 @@
+{
+  "date_jst": "2026-12-02",
+  "environment": {
+    "build": "release",
+    "cpu": "Intel Core i7-12700F",
+    "jobs": 4,
+    "python": "3.12.3",
+    "rust": "1.95.0",
+    "system": "Linux x86_64 (WSL2)",
+    "time_limit_ms": 2000
+  },
+  "suites": {
+    "development": {
+      "cases": 24,
+      "comparisons": {
+        "hybrid_vs_direct": {
+          "left_only": 0,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 4,
+          "win": 20
+        },
+        "hybrid_vs_gross-first": {
+          "left_only": 6,
+          "loss": 1,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 0,
+          "win": 17
+        }
+      },
+      "pool_range": [
+        43,
+        65
+      ],
+      "results_sha256": "d1311c69049879a33dd63d2ec9c3f8e932b826c3490b398d98475780eeb5c3f9",
+      "solvers": {
+        "direct": {
+          "judge_wall_ns_median": 88953.0,
+          "negative_score": 0,
+          "peak_rss_kib_median": 10880.0,
+          "solver_wall_ns_median": 14648573.5,
+          "statuses": {
+            "verified": 24
+          },
+          "zero_trade": 8
+        },
+        "gross-first": {
+          "judge_wall_ns_median": 83652.0,
+          "negative_score": 1,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 5106938.5,
+          "statuses": {
+            "rejected": 6,
+            "verified": 18
+          },
+          "zero_trade": 0
+        },
+        "hybrid": {
+          "judge_wall_ns_median": 93787.0,
+          "negative_score": 0,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 4975118.0,
+          "statuses": {
+            "verified": 24
+          },
+          "zero_trade": 1
+        }
+      },
+      "source": {
+        "costed": true,
+        "generator": "routeviz-synthetic-1",
+        "objective": "mixed",
+        "seed": 42,
+        "seeds_sha256": "49dd169139e489ad9c6809675d84aefd6b0a74d3feef9a50a45ba5ac8b063585",
+        "split": "development",
+        "tokens": 12
+      }
+    },
+    "ethereum_historical": {
+      "blocks": [
+        19000100,
+        19000400
+      ],
+      "cases": 14,
+      "comparisons": {
+        "hybrid_vs_direct": {
+          "left_only": 0,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 11,
+          "win": 3
+        },
+        "hybrid_vs_gross-first": {
+          "left_only": 0,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 13,
+          "win": 1
+        }
+      },
+      "pool_range": [
+        4,
+        4
+      ],
+      "results_sha256": "3cff6d91d696378fe1eb94d6577e64d37bb163b88c96c940716efd43babf3b89",
+      "solvers": {
+        "direct": {
+          "judge_wall_ns_median": 41699.5,
+          "negative_score": 0,
+          "peak_rss_kib_median": 10880.0,
+          "solver_wall_ns_median": 14554666.5,
+          "statuses": {
+            "verified": 14
+          },
+          "zero_trade": 6
+        },
+        "gross-first": {
+          "judge_wall_ns_median": 39790.0,
+          "negative_score": 0,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 1713788.5,
+          "statuses": {
+            "verified": 14
+          },
+          "zero_trade": 6
+        },
+        "hybrid": {
+          "judge_wall_ns_median": 37297.5,
+          "negative_score": 0,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 1698951.5,
+          "statuses": {
+            "verified": 14
+          },
+          "zero_trade": 6
+        }
+      },
+      "source": {
+        "split": "custom"
+      }
+    },
+    "evaluation": {
+      "cases": 24,
+      "comparisons": {
+        "hybrid_vs_direct": {
+          "left_only": 0,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 4,
+          "win": 20
+        },
+        "hybrid_vs_gross-first": {
+          "left_only": 6,
+          "loss": 1,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 1,
+          "win": 16
+        }
+      },
+      "pool_range": [
+        41,
+        67
+      ],
+      "results_sha256": "6f8cbb98821202c1638e3acddc5cd41109b45e05e1d708668aa13d6453862ec4",
+      "solvers": {
+        "direct": {
+          "judge_wall_ns_median": 88840.0,
+          "negative_score": 0,
+          "peak_rss_kib_median": 10880.0,
+          "solver_wall_ns_median": 14707165.0,
+          "statuses": {
+            "verified": 24
+          },
+          "zero_trade": 8
+        },
+        "gross-first": {
+          "judge_wall_ns_median": 103768.5,
+          "negative_score": 1,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 5119964.0,
+          "statuses": {
+            "rejected": 6,
+            "verified": 18
+          },
+          "zero_trade": 0
+        },
+        "hybrid": {
+          "judge_wall_ns_median": 115262.5,
+          "negative_score": 0,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 5044686.0,
+          "statuses": {
+            "verified": 24
+          },
+          "zero_trade": 1
+        }
+      },
+      "source": {
+        "costed": true,
+        "generator": "routeviz-synthetic-1",
+        "objective": "mixed",
+        "seeds_sha256": "05b367606b97609db3d08e5be4754dcb4e78bbf8cbd9fbea9880180c415c443b",
+        "split": "evaluation",
+        "tokens": 12
+      }
+    },
+    "standard_swap": {
+      "cases": 12,
+      "comparisons": {
+        "dual_vs_direct": {
+          "left_only": 0,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 0,
+          "win": 12
+        },
+        "dual_vs_routeviz-prime": {
+          "left_only": 9,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 0,
+          "win": 3
+        },
+        "dual_vs_routeviz-split-fw": {
+          "left_only": 9,
+          "loss": 0,
+          "neither": 0,
+          "right_only": 0,
+          "tie": 0,
+          "win": 3
+        }
+      },
+      "pool_range": [
+        46,
+        66
+      ],
+      "results_sha256": "6165aa082cb82adfa8554d6c5f329cee10115586f3c7c6aa2073882ae34779bc",
+      "solvers": {
+        "direct": {
+          "judge_wall_ns_median": 79321.0,
+          "negative_score": 0,
+          "peak_rss_kib_median": 10880.0,
+          "solver_wall_ns_median": 15351737.5,
+          "statuses": {
+            "verified": 12
+          },
+          "zero_trade": 0
+        },
+        "dual": {
+          "judge_wall_ns_median": 108110.0,
+          "negative_score": 0,
+          "peak_rss_kib_median": 3520.0,
+          "solver_wall_ns_median": 2254088.5,
+          "statuses": {
+            "verified": 12
+          },
+          "zero_trade": 0
+        },
+        "routeviz-prime": {
+          "judge_wall_ns_median": 106805,
+          "negative_score": 0,
+          "peak_rss_kib_median": 4000.0,
+          "solver_wall_ns_median": 1757370.0,
+          "statuses": {
+            "process_error": 9,
+            "verified": 3
+          },
+          "zero_trade": 0
+        },
+        "routeviz-split-fw": {
+          "judge_wall_ns_median": 87438,
+          "negative_score": 0,
+          "peak_rss_kib_median": 4000.0,
+          "solver_wall_ns_median": 2153139.5,
+          "statuses": {
+            "process_error": 9,
+            "verified": 3
+          },
+          "zero_trade": 0
+        }
+      },
+      "source": {
+        "costed": false,
+        "generator": "routeviz-synthetic-1",
+        "objective": "swap_exact",
+        "seed": 123456,
+        "seeds_sha256": "94f873adf4822179973e2fd00ebd5fccb99d5b313830e1a93acc7da508f43915",
+        "split": "development",
+        "tokens": 12
+      }
+    }
+  }
+}

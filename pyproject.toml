@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin==1.10.2"]
+build-backend = "maturin"
+
+[project]
+name = "latticeroute"
+version = "0.1.0"
+description = "Integer replay, trade routing, and solver experiments"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE", "licenses/*.txt", "vendor/routeviz/LICENSE"]
+requires-python = ">=3.10"
+
+[project.scripts]
+latticeroute-bench = "latticeroute.cli:main"
+
+[tool.maturin]
+manifest-path = "bindings/python/Cargo.toml"
+python-source = "python"
+module-name = "latticeroute._native"
+include = [{path = "PROVENANCE.md", format = "sdist"}]
+exclude = [
+    "audit/**/*",
+    "benchmarks/**/*",
+    "python/tests/**/*",
+    "web/**/*",
+    ".github/**/*",
+]

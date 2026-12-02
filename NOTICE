@@ -1,0 +1,25 @@
+LatticeRoute
+Copyright (c) 2026 LatticeRoute contributors
+
+RouteViz Rust source, CLI and documentation at vendor/routeviz/
+Copyright (c) 2026 Aaron Fitzgerald
+MIT license reproduced verbatim in vendor/routeviz/LICENSE.
+
+CFMMRouter.jl method and audit reference
+Copyright (c) 2021 Guillermo Angeris, Theo Diamandis
+MIT license reproduced in licenses/CFMMRouter.jl-MIT.txt.
+
+CFMMRouter-rs audit reference
+Copyright (c) 2024 <be1uga T>
+MIT license reproduced in licenses/CFMMRouter-rs-MIT.txt.
+
+rcompat-lbfgsb optional optimization dependency
+Copyright (c) 2026 Denis Demin
+MIT license reproduced in licenses/rcompat-lbfgsb-MIT.txt.
+
+PyO3 Python bindings, distributed under the MIT license option
+Copyright (c) 2023-present PyO3 Project and Contributors
+MIT license reproduced in licenses/PyO3-MIT.txt.
+
+See PROVENANCE.md for commit identifiers, the audit attachment record,
+and paper citations.

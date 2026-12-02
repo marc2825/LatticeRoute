@@ -1,0 +1,75 @@
+name: Verification
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        id: python310
+        with:
+          python-version: "3.10"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        id: python312
+        with:
+          python-version: "3.12"
+      - run: |
+          rustup toolchain install 1.95.0 --profile minimal --component rustfmt --component clippy
+          rustup override set 1.95.0
+      - run: |
+          cargo fmt -p latticeroute -p latticeroute-cli -p latticeroute-python -- --check
+          rustfmt --edition 2024 --check audit/harness/lib.rs audit/harness/score.rs audit/harness/dual.rs audit/harness/costs.rs audit/harness/market.rs
+      - run: cargo clippy --locked -p latticeroute -p latticeroute-cli -p latticeroute-python --all-features --all-targets -- -D warnings
+      - run: cargo test --locked -p latticeroute --no-default-features
+      - run: cargo test --locked --workspace --all-features
+      - name: Build the source distribution and test its wheel
+        env:
+          PY310: ${{ steps.python310.outputs.python-path }}
+          PY312: ${{ steps.python312.outputs.python-path }}
+        run: |
+          repo="$PWD"
+          package_dir=$(mktemp -d "$RUNNER_TEMP/latticeroute-package.XXXXXX")
+          "$PY312" -m venv "$package_dir/build"
+          "$package_dir/build/bin/python" -m pip install maturin==1.10.2
+          maturin="$package_dir/build/bin/maturin"
+          "$maturin" sdist --out "$package_dir"
+          archives=("$package_dir"/*.tar.gz)
+          test "${#archives[@]}" -eq 1
+          tar -tzf "${archives[0]}" > "$package_dir/files"
+          if grep -Eq '/(audit|benchmarks|web|python/tests)/' "$package_dir/files"; then
+            echo "Unexpected repository assets in the source distribution"
+            exit 1
+          fi
+          mkdir "$package_dir/source"
+          tar -xzf "${archives[0]}" -C "$package_dir/source" --strip-components=1
+          (
+            cd "$package_dir/source"
+            test -f LICENSE
+            test -f NOTICE
+            test -f PROVENANCE.md
+            test -f licenses/CFMMRouter.jl-MIT.txt
+            test -f vendor/routeviz/LICENSE
+            export CARGO_TARGET_DIR="$repo/target"
+            # Maturin drops unused workspace members from the archive manifest.
+            cargo metadata --format-version 1 >/dev/null
+            "$maturin" build --locked --release --compatibility linux -i "$PY312" --out "$package_dir/wheels"
+          )
+          cargo build --locked --release -p latticeroute-cli
+          export LATTICEROUTE_TEST_CLI="$repo/target/release/latticeroute"
+          cd "$package_dir"
+          for version in "$PY310" "$PY312"; do
+            "$version" -m venv --clear "$package_dir/verify"
+            test_python="$package_dir/verify/bin/python"
+            "$test_python" -m pip install --no-deps "$package_dir/wheels/"*.whl
+            "$test_python" -m unittest discover -s "$repo/python/tests" -v
+          done
+      - run: |
+          cargo install --locked --version 0.22.2 cargo-deny
+          cargo deny --locked --all-features check licenses

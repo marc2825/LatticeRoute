@@ -1,0 +1,259 @@
+{
+  "live_replay": {
+    "delta_bytes": 12666,
+    "first_block": 26542765,
+    "full_snapshot_bytes": 2356164,
+    "last_block": 26542801,
+    "median_sync_ns": 2842766.5,
+    "observed_seconds": 420,
+    "reorganizations": 0,
+    "state_matches": 36,
+    "transitions": 36
+  },
+  "prediction": {
+    "cases": 22,
+    "comparison": {
+      "left_only": 0,
+      "loss": 0,
+      "neither": 0,
+      "right_only": 0,
+      "tie": 9,
+      "win": 13
+    },
+    "counts": {
+      "enumerate": {
+        "verified": 22
+      },
+      "one-lot": {
+        "verified": 22
+      }
+    },
+    "reference_matches": 44,
+    "results_sha256": "2c28bca3dd9f979e9c484114b7636e955285b1f7d0738f787830dae0f5c0843e"
+  },
+  "publication_scope": "Development measurements. The public summary includes aggregate findings and omits per-case market outputs and venue metadata derived from the withheld exchange captures.",
+  "quote_limits": {
+    "combined": 12000,
+    "first": 2048
+  },
+  "retention": [
+    {
+      "case": "scale-1000-mixed-book",
+      "cold": {
+        "cache_hits": 2874,
+        "candidate_paths": 10,
+        "incumbent_reused": false,
+        "quote_requests": 7601,
+        "score": 744099,
+        "search_build_ns": 5128770,
+        "status": "candidate_found",
+        "verify_ns": 2873644,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "first": {
+        "cache_hits": 966,
+        "candidate_paths": 6,
+        "incumbent_reused": false,
+        "quote_requests": 2048,
+        "score": 755275,
+        "search_build_ns": 940311,
+        "status": "quote_limit",
+        "verify_ns": 35120,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "refined": {
+        "cache_hits": 3245,
+        "candidate_paths": 10,
+        "incumbent_reused": false,
+        "quote_requests": 6561,
+        "score": 755275,
+        "search_build_ns": 1431576,
+        "status": "candidate_found",
+        "verify_ns": 19311,
+        "warm_attempted": true,
+        "warm_feasible": true
+      },
+      "second_budget": 9952
+    },
+    {
+      "case": "scale-10000-mixed-book",
+      "cold": {
+        "cache_hits": 1177,
+        "candidate_paths": 7,
+        "incumbent_reused": false,
+        "quote_requests": 5643,
+        "score": 738849,
+        "search_build_ns": 1791421,
+        "status": "candidate_found",
+        "verify_ns": 8058549,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "first": {
+        "cache_hits": 538,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 1468,
+        "score": 752817,
+        "search_build_ns": 488013,
+        "status": "candidate_found",
+        "verify_ns": 14454119,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "refined": {
+        "cache_hits": 1984,
+        "candidate_paths": 7,
+        "incumbent_reused": false,
+        "quote_requests": 5158,
+        "score": 752817,
+        "search_build_ns": 1470625,
+        "status": "candidate_found",
+        "verify_ns": 231317,
+        "warm_attempted": true,
+        "warm_feasible": true
+      },
+      "second_budget": 10532
+    },
+    {
+      "case": "ethereum-2024",
+      "cold": {
+        "cache_hits": 377,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 590,
+        "score": 5141603395,
+        "search_build_ns": 168961,
+        "status": "candidate_found",
+        "verify_ns": 1190,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "first": {
+        "cache_hits": 377,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 590,
+        "score": 5141603395,
+        "search_build_ns": 190445,
+        "status": "candidate_found",
+        "verify_ns": 3093,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "refined": {
+        "cache_hits": 495,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 591,
+        "score": 5141603395,
+        "search_build_ns": 157975,
+        "status": "candidate_found",
+        "verify_ns": 1871,
+        "warm_attempted": true,
+        "warm_feasible": true
+      },
+      "second_budget": 11410
+    },
+    {
+      "case": "ethereum-2026",
+      "cold": {
+        "cache_hits": 377,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 590,
+        "score": 3350198432,
+        "search_build_ns": 167593,
+        "status": "candidate_found",
+        "verify_ns": 1262,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "first": {
+        "cache_hits": 377,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 590,
+        "score": 3350198432,
+        "search_build_ns": 170250,
+        "status": "candidate_found",
+        "verify_ns": 1712,
+        "warm_attempted": false,
+        "warm_feasible": false
+      },
+      "refined": {
+        "cache_hits": 495,
+        "candidate_paths": 4,
+        "incumbent_reused": false,
+        "quote_requests": 591,
+        "score": 3350198432,
+        "search_build_ns": 121480,
+        "status": "candidate_found",
+        "verify_ns": 1267,
+        "warm_attempted": true,
+        "warm_feasible": true
+      },
+      "second_budget": 11410
+    }
+  ],
+  "rpc_cross_check": [
+    {
+      "checks": [
+        {
+          "elapsed_ns": 7579484071,
+          "height": 26542765,
+          "snapshot_sha256": "4bebf839a608a8646219b34c20a04f66441a182c12231300591e173199d7e88b"
+        },
+        {
+          "elapsed_ns": 5556855494,
+          "height": 26542801,
+          "snapshot_sha256": "ce8b0411379ce3b7e4d72f382168787b3eda01e8ec1e433c418a4796b7dddbc5"
+        }
+      ],
+      "provider": "https://eth.drpc.org"
+    },
+    {
+      "checks": [
+        {
+          "elapsed_ns": 5356232314,
+          "height": 26542765,
+          "snapshot_sha256": "4bebf839a608a8646219b34c20a04f66441a182c12231300591e173199d7e88b"
+        },
+        {
+          "elapsed_ns": 3223943583,
+          "height": 26542801,
+          "snapshot_sha256": "ce8b0411379ce3b7e4d72f382168787b3eda01e8ec1e433c418a4796b7dddbc5"
+        }
+      ],
+      "provider": "https://ethereum-rpc.publicnode.com"
+    }
+  ],
+  "subprocess_deadlines_ms": {
+    "10": {
+      "counts": {
+        "market-direct": {
+          "timeout": 2,
+          "verified": 4
+        },
+        "market-search": {
+          "timeout": 2,
+          "verified": 4
+        }
+      },
+      "results_sha256": "0af18f7e90e94015093d6b48a7a5d1a3cd3dbee8ae0424398b7f6cd09f7050f3"
+    },
+    "2000": {
+      "counts": {
+        "market-direct": {
+          "verified": 6
+        },
+        "market-search": {
+          "verified": 6
+        }
+      },
+      "results_sha256": "f49ecee5bd09979f03b03685b38894e885cd02d1cff0ecf247686d20f222d7a8"
+    }
+  }
+}

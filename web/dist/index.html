@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LatticeRouteの市場、取引計画、独立採点結果をローカルで表示します。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>LatticeRoute | 取引経路</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true"></span>LatticeRoute</div>
+    <div class="tools">
+      <button id="demo" type="button">デモを開く</button>
+      <label class="file-button">JSONを開く<input id="files" type="file" accept=".json,application/json" multiple aria-label="市場・取引計画・採点結果のJSONを開く"></label>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>取引経路</h1>
+      <p id="dataset" aria-live="polite"></p>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <section class="metrics" aria-label="採点の概要">
+      <div class="metric"><span>採点結果</span><strong id="verdict">—</strong><small id="verdict-detail"></small></div>
+      <div class="metric"><span id="score-label">純出力</span><strong id="score">—</strong><small id="score-unit">最小単位</small></div>
+      <div class="metric"><span>実行費用</span><strong id="cost">—</strong><small id="cost-unit">最小単位</small></div>
+      <div class="metric"><span>経路 / プール</span><strong id="counts">—</strong><small id="turnover"></small></div>
+    </section>
+    <div class="workspace">
+      <section class="panel network" aria-labelledby="market-title">
+        <div class="panel-title"><h2 id="market-title">市場グラフ</h2><span id="market-info"></span></div>
+        <div class="plot"><canvas id="network" role="img" aria-label="トークンと取引経路のグラフ"></canvas></div>
+        <div class="legend" aria-label="凡例">
+          <span><i class="line constant" aria-hidden="true"></i>定積</span>
+          <span><i class="line concentrated" aria-hidden="true"></i>集中流動性</span>
+          <span><i class="line order-book" aria-hidden="true"></i>指値板</span>
+          <span><i class="line active" aria-hidden="true"></i>取引経路</span>
+        </div>
+      </section>
+      <section class="panel detail" aria-labelledby="plan-title">
+        <div class="panel-title"><h2 id="plan-title">取引計画</h2></div>
+        <div id="filters" class="filters" aria-label="表示する経路"></div>
+        <div id="steps" class="steps"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

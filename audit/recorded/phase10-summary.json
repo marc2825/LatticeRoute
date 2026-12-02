@@ -1,0 +1,1254 @@
+{
+  "deadlines": {
+    "repeats": 5,
+    "runs": {
+      "10": {
+        "cases": {
+          "ethereum-2024": {
+            "full": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 330521,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2437048,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "phase9-4ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 327122,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2456296,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 331745,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 352245,
+                "input_read": 31617,
+                "output_write": 28302,
+                "search_and_build": 397046,
+                "setup": 22780,
+                "total": 826204,
+                "verify": 7040
+              },
+              "solver_wall_median_ns": 2322405,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "timed-4ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 323379,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 347634,
+                "input_read": 36009,
+                "output_write": 29130,
+                "search_and_build": 368870,
+                "setup": 23677,
+                "total": 826146,
+                "verify": 6590
+              },
+              "solver_wall_median_ns": 2393546,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            }
+          },
+          "ethereum-2026": {
+            "full": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 326656,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2299270,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "phase9-4ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 332026,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2492228,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 349087,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 357953,
+                "input_read": 53448,
+                "output_write": 24948,
+                "search_and_build": 369329,
+                "setup": 24064,
+                "total": 858070,
+                "verify": 6972
+              },
+              "solver_wall_median_ns": 2274214,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "timed-4ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 331482,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 353453,
+                "input_read": 49479,
+                "output_write": 26494,
+                "search_and_build": 369017,
+                "setup": 23209,
+                "total": 843451,
+                "verify": 6586
+              },
+              "solver_wall_median_ns": 2312636,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            }
+          },
+          "scale-1000-mixed-book": {
+            "full": {
+              "best_integer_gap": "148051132",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 854956.5,
+              "peak_rss_median_kib": 6400.0,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 4724478,
+              "statuses": {
+                "timeout": 1,
+                "verified": 4
+              },
+              "verified_score_range": [
+                "744099",
+                "744099"
+              ]
+            },
+            "phase9-4ms": {
+              "best_integer_gap": "148039956",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 882751,
+              "peak_rss_median_kib": 6240,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 5339765,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "755275",
+                "755275"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": "148335980",
+              "internal_statuses": {
+                "time_limit": 4
+              },
+              "judge_wall_median_ns": 825733.5,
+              "peak_rss_median_kib": 4960.0,
+              "profile_median_ns": {
+                "input_parse": 771078.0,
+                "input_read": 61801.0,
+                "output_write": 25177.5,
+                "search_and_build": 96401.0,
+                "setup": 34529.0,
+                "total": 1032118.5,
+                "verify": 30118.5
+              },
+              "solver_wall_median_ns": 2611823,
+              "statuses": {
+                "timeout": 1,
+                "verified": 4
+              },
+              "verified_score_range": [
+                "459251",
+                "459251"
+              ]
+            },
+            "timed-4ms": {
+              "best_integer_gap": "148039956",
+              "internal_statuses": {
+                "candidate_found": 4,
+                "time_limit": 1
+              },
+              "judge_wall_median_ns": 922075,
+              "peak_rss_median_kib": 6400,
+              "profile_median_ns": {
+                "input_parse": 800054,
+                "input_read": 59675,
+                "output_write": 26609,
+                "search_and_build": 2415596,
+                "setup": 36238,
+                "total": 3599113,
+                "verify": 153369
+              },
+              "solver_wall_median_ns": 5205941,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "459251",
+                "755275"
+              ]
+            }
+          },
+          "scale-10000-mixed-book": {
+            "full": {
+              "best_integer_gap": null,
+              "internal_statuses": {},
+              "judge_wall_median_ns": null,
+              "peak_rss_median_kib": null,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 10365318,
+              "statuses": {
+                "timeout": 5
+              },
+              "verified_score_range": null
+            },
+            "phase9-4ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {},
+              "judge_wall_median_ns": null,
+              "peak_rss_median_kib": null,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 10461281,
+              "statuses": {
+                "timeout": 5
+              },
+              "verified_score_range": null
+            },
+            "timed-1ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {},
+              "judge_wall_median_ns": null,
+              "peak_rss_median_kib": 14560.0,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 10454178,
+              "statuses": {
+                "timeout": 5
+              },
+              "verified_score_range": null
+            },
+            "timed-4ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {
+                "time_limit": 1
+              },
+              "judge_wall_median_ns": 8812078,
+              "peak_rss_median_kib": 14560.0,
+              "profile_median_ns": {
+                "input_parse": 7701659,
+                "input_read": 355643,
+                "output_write": 28861,
+                "search_and_build": 0,
+                "setup": 50329,
+                "total": 8140190,
+                "verify": 0
+              },
+              "solver_wall_median_ns": 10402680,
+              "statuses": {
+                "no_candidate": 1,
+                "timeout": 4
+              },
+              "verified_score_range": null
+            }
+          }
+        },
+        "counts": {
+          "full": {
+            "timeout": 6,
+            "verified": 24
+          },
+          "phase9-4ms": {
+            "timeout": 5,
+            "verified": 25
+          },
+          "timed-1ms": {
+            "timeout": 6,
+            "verified": 24
+          },
+          "timed-4ms": {
+            "no_candidate": 1,
+            "timeout": 4,
+            "verified": 25
+          }
+        },
+        "results_sha256": "b094768c679cdb43258f728d1cea95eafbf0295c8672c41cce9f7b12cdb4f897"
+      },
+      "35": {
+        "cases": {
+          "ethereum-2024": {
+            "full": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 329222,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2569480,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "phase9-12ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 322458,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2456142,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "phase9-4ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 327207,
+              "peak_rss_median_kib": 4320,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2507094,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "timed-12ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 336747,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 368416,
+                "input_read": 33141,
+                "output_write": 29869,
+                "search_and_build": 386841,
+                "setup": 23258,
+                "total": 851204,
+                "verify": 7526
+              },
+              "solver_wall_median_ns": 2419692,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 335661,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 347130,
+                "input_read": 33653,
+                "output_write": 30196,
+                "search_and_build": 366510,
+                "setup": 21232,
+                "total": 810553,
+                "verify": 6855
+              },
+              "solver_wall_median_ns": 2357496,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            },
+            "timed-4ms": {
+              "best_integer_gap": "207544465107150",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 325940,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 345472,
+                "input_read": 30407,
+                "output_write": 29785,
+                "search_and_build": 373681,
+                "setup": 21359,
+                "total": 828397,
+                "verify": 7009
+              },
+              "solver_wall_median_ns": 2422298,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "5141603395",
+                "5141603395"
+              ]
+            }
+          },
+          "ethereum-2026": {
+            "full": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 347471,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2303811,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "phase9-12ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 339916,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2544709,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "phase9-4ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 337277,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 2532016,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "timed-12ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 333885,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 366696,
+                "input_read": 55042,
+                "output_write": 23581,
+                "search_and_build": 364403,
+                "setup": 22806,
+                "total": 886932,
+                "verify": 6742
+              },
+              "solver_wall_median_ns": 2361286,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {
+                "candidate_found": 4,
+                "time_limit": 1
+              },
+              "judge_wall_median_ns": 351327,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 360384,
+                "input_read": 50244,
+                "output_write": 26037,
+                "search_and_build": 368296,
+                "setup": 25489,
+                "total": 899586,
+                "verify": 6974
+              },
+              "solver_wall_median_ns": 2392494,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            },
+            "timed-4ms": {
+              "best_integer_gap": "37117355740716",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 338088,
+              "peak_rss_median_kib": 4480,
+              "profile_median_ns": {
+                "input_parse": 378147,
+                "input_read": 49242,
+                "output_write": 29620,
+                "search_and_build": 367955,
+                "setup": 24346,
+                "total": 862533,
+                "verify": 7561
+              },
+              "solver_wall_median_ns": 2392401,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "3327462012",
+                "3327462012"
+              ]
+            }
+          },
+          "scale-1000-mixed-book": {
+            "full": {
+              "best_integer_gap": "148051132",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 881265,
+              "peak_rss_median_kib": 6400,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 4959821,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "744099",
+                "744099"
+              ]
+            },
+            "phase9-12ms": {
+              "best_integer_gap": "148039956",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 845453,
+              "peak_rss_median_kib": 6240,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 5654558,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "755275",
+                "755275"
+              ]
+            },
+            "phase9-4ms": {
+              "best_integer_gap": "148039956",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 850770,
+              "peak_rss_median_kib": 6240,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 5576483,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "755275",
+                "755275"
+              ]
+            },
+            "timed-12ms": {
+              "best_integer_gap": "148039956",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 859168,
+              "peak_rss_median_kib": 6400,
+              "profile_median_ns": {
+                "input_parse": 870597,
+                "input_read": 75506,
+                "output_write": 31459,
+                "search_and_build": 2370415,
+                "setup": 36785,
+                "total": 3650812,
+                "verify": 150333
+              },
+              "solver_wall_median_ns": 5271384,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "755275",
+                "755275"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": "148335980",
+              "internal_statuses": {
+                "time_limit": 5
+              },
+              "judge_wall_median_ns": 806892,
+              "peak_rss_median_kib": 4960,
+              "profile_median_ns": {
+                "input_parse": 824366,
+                "input_read": 67137,
+                "output_write": 26190,
+                "search_and_build": 60900,
+                "setup": 35503,
+                "total": 1031901,
+                "verify": 16993
+              },
+              "solver_wall_median_ns": 2669429,
+              "statuses": {
+                "no_candidate": 2,
+                "verified": 3
+              },
+              "verified_score_range": [
+                "459251",
+                "459251"
+              ]
+            },
+            "timed-4ms": {
+              "best_integer_gap": "148039956",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 920945,
+              "peak_rss_median_kib": 6400,
+              "profile_median_ns": {
+                "input_parse": 832115,
+                "input_read": 82796,
+                "output_write": 30471,
+                "search_and_build": 2457663,
+                "setup": 38818,
+                "total": 3637326,
+                "verify": 164228
+              },
+              "solver_wall_median_ns": 5384030,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "755275",
+                "755275"
+              ]
+            }
+          },
+          "scale-10000-mixed-book": {
+            "full": {
+              "best_integer_gap": "440758390",
+              "internal_statuses": {},
+              "judge_wall_median_ns": 8272020,
+              "peak_rss_median_kib": 16316,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 16584514,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "738849",
+                "738849"
+              ]
+            },
+            "phase9-12ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {},
+              "judge_wall_median_ns": 6187921,
+              "peak_rss_median_kib": 16000,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 15426689,
+              "statuses": {
+                "no_candidate": 5
+              },
+              "verified_score_range": null
+            },
+            "phase9-4ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {},
+              "judge_wall_median_ns": 6195924,
+              "peak_rss_median_kib": 16000,
+              "profile_median_ns": null,
+              "solver_wall_median_ns": 13991563,
+              "statuses": {
+                "no_candidate": 5
+              },
+              "verified_score_range": null
+            },
+            "timed-12ms": {
+              "best_integer_gap": "440744422",
+              "internal_statuses": {
+                "candidate_found": 5
+              },
+              "judge_wall_median_ns": 8229280,
+              "peak_rss_median_kib": 14560,
+              "profile_median_ns": {
+                "input_parse": 8111249,
+                "input_read": 420527,
+                "output_write": 39857,
+                "search_and_build": 1936218,
+                "setup": 238902,
+                "total": 11417873,
+                "verify": 670342
+              },
+              "solver_wall_median_ns": 13860015,
+              "statuses": {
+                "verified": 5
+              },
+              "verified_score_range": [
+                "752817",
+                "752817"
+              ]
+            },
+            "timed-1ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {
+                "time_limit": 5
+              },
+              "judge_wall_median_ns": 6189232,
+              "peak_rss_median_kib": 14560,
+              "profile_median_ns": {
+                "input_parse": 7983547,
+                "input_read": 404515,
+                "output_write": 26579,
+                "search_and_build": 0,
+                "setup": 120152,
+                "total": 8530891,
+                "verify": 0
+              },
+              "solver_wall_median_ns": 10693073,
+              "statuses": {
+                "no_candidate": 5
+              },
+              "verified_score_range": null
+            },
+            "timed-4ms": {
+              "best_integer_gap": null,
+              "internal_statuses": {
+                "time_limit": 5
+              },
+              "judge_wall_median_ns": 6122872,
+              "peak_rss_median_kib": 14560,
+              "profile_median_ns": {
+                "input_parse": 7952112,
+                "input_read": 444082,
+                "output_write": 25792,
+                "search_and_build": 0,
+                "setup": 78801,
+                "total": 8460475,
+                "verify": 0
+              },
+              "solver_wall_median_ns": 10571152,
+              "statuses": {
+                "no_candidate": 5
+              },
+              "verified_score_range": null
+            }
+          }
+        },
+        "counts": {
+          "full": {
+            "verified": 30
+          },
+          "phase9-12ms": {
+            "no_candidate": 5,
+            "verified": 25
+          },
+          "phase9-4ms": {
+            "no_candidate": 5,
+            "verified": 25
+          },
+          "timed-12ms": {
+            "verified": 30
+          },
+          "timed-1ms": {
+            "no_candidate": 7,
+            "verified": 23
+          },
+          "timed-4ms": {
+            "no_candidate": 5,
+            "verified": 25
+          }
+        },
+        "results_sha256": "a096c4def9e32bbfee9078b67845e7405d46740b7fa926ce5c7367f0b3f8d70c"
+      }
+    }
+  },
+  "ethereum": {
+    "full_read_failures": {
+      "https://eth.drpc.org": "HTTP 429",
+      "https://public.1rpc.io": "invalid JSON response",
+      "https://rpc.flashbots.net": "HTTP 403"
+    },
+    "full_read_matches": [
+      {
+        "checks": [
+          {
+            "elapsed_ns": 5413671540,
+            "height": 26543278,
+            "snapshot_sha256": "f530d4dc32a2a9b86ba4ddf6f21d0cf0d3be1d888fb34ead5a4dc97d7eed407e"
+          },
+          {
+            "elapsed_ns": 6072796826,
+            "height": 26543349,
+            "snapshot_sha256": "fb0a688de87d33214fcfb1b7dec218d7c67171d05ec7a559431b15229720c922"
+          }
+        ],
+        "provider": "https://ethereum-rpc.publicnode.com"
+      }
+    ],
+    "replay": {
+      "delta_bytes": 25487,
+      "first_block": 26543278,
+      "full_snapshot_bytes": 4646879,
+      "last_block": 26543349,
+      "median_sync_ns": 2771091,
+      "observed_seconds": 840,
+      "reorganizations": 0,
+      "state_matches": 71,
+      "transitions": 71
+    },
+    "rpc_heads": {
+      "common_matches": 24,
+      "common_mismatches": 0,
+      "elapsed_seconds": 460.761,
+      "equal_height": 23,
+      "height_differences": {
+        "-1": 1,
+        "0": 23
+      },
+      "interval_seconds": 20.0,
+      "latest_by_provider": {
+        "https://eth.drpc.org": {
+          "errors": 0,
+          "max_ns": 1262203798,
+          "median_ns": 227646391.5
+        },
+        "https://ethereum-rpc.publicnode.com": {
+          "errors": 0,
+          "max_ns": 905292711,
+          "median_ns": 186669379.0
+        }
+      },
+      "observations": [
+        {
+          "common_height": 26543304,
+          "common_match": true,
+          "elapsed_ms": 0,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543306,
+          "common_match": true,
+          "elapsed_ms": 20000,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543307,
+          "common_match": true,
+          "elapsed_ms": 40000,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543309,
+          "common_match": true,
+          "elapsed_ms": 60000,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543311,
+          "common_match": true,
+          "elapsed_ms": 80001,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543312,
+          "common_match": true,
+          "elapsed_ms": 100001,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543314,
+          "common_match": true,
+          "elapsed_ms": 120001,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543316,
+          "common_match": true,
+          "elapsed_ms": 140001,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543318,
+          "common_match": true,
+          "elapsed_ms": 160001,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543319,
+          "common_match": true,
+          "elapsed_ms": 180002,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543321,
+          "common_match": true,
+          "elapsed_ms": 200002,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543323,
+          "common_match": true,
+          "elapsed_ms": 220002,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543325,
+          "common_match": true,
+          "elapsed_ms": 240002,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543326,
+          "common_match": true,
+          "elapsed_ms": 260003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543328,
+          "common_match": true,
+          "elapsed_ms": 280003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543330,
+          "common_match": true,
+          "elapsed_ms": 300003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543331,
+          "common_match": true,
+          "elapsed_ms": 320003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543333,
+          "common_match": true,
+          "elapsed_ms": 340003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543335,
+          "common_match": true,
+          "elapsed_ms": 360003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543337,
+          "common_match": true,
+          "elapsed_ms": 380003,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543338,
+          "common_match": true,
+          "elapsed_ms": 400004,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543340,
+          "common_match": true,
+          "elapsed_ms": 420004,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543342,
+          "common_match": true,
+          "elapsed_ms": 440004,
+          "height_difference": 0
+        },
+        {
+          "common_height": 26543343,
+          "common_match": true,
+          "elapsed_ms": 460004,
+          "height_difference": -1
+        }
+      ],
+      "paired_heads": 24,
+      "providers": [
+        "https://ethereum-rpc.publicnode.com",
+        "https://eth.drpc.org"
+      ]
+    }
+  },
+  "okx": {
+    "1500": {
+      "aligned_generations": 2,
+      "connections": 2,
+      "events": 1259,
+      "forced_disconnect_to_aligned_ms": 388,
+      "largest_observed_future_offset_ms": 1201,
+      "largest_observed_skew_ms": 501,
+      "outcomes": {
+        "aligned": 1235,
+        "book timestamps are too far apart": 18,
+        "waiting for both books in the current connection": 6
+      }
+    },
+    "250": {
+      "aligned_generations": 1,
+      "connections": 2,
+      "events": 1259,
+      "forced_disconnect_to_aligned_ms": 13822,
+      "largest_observed_future_offset_ms": 1201,
+      "largest_observed_skew_ms": 501,
+      "outcomes": {
+        "aligned": 263,
+        "book timestamps are outside the freshness window": 972,
+        "book timestamps are too far apart": 18,
+        "waiting for both books in the current connection": 6
+      }
+    },
+    "disconnects": {
+      "duration": 1,
+      "test_disconnect": 1
+    },
+    "session_seconds": 67.393
+  },
+  "prediction_fees": [
+    {
+      "action": "merge",
+      "case": "narrow-buy",
+      "fee_blind_plan_net_micros": 89999,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 0,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 89999,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "narrow-buy",
+      "fee_blind_plan_net_micros": 49999,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 100,
+      "modeled_fee_micros": 40000,
+      "net_collateral_micros": 49999,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "none",
+      "case": "narrow-buy",
+      "fee_blind_plan_net_micros": -110001,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 500,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 0,
+      "outcome_quantity": 0
+    },
+    {
+      "action": "none",
+      "case": "narrow-buy",
+      "fee_blind_plan_net_micros": -189941,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 700,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 0,
+      "outcome_quantity": 0
+    },
+    {
+      "action": "split",
+      "case": "narrow-sell",
+      "fee_blind_plan_net_micros": 89999,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 0,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 89999,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "split",
+      "case": "narrow-sell",
+      "fee_blind_plan_net_micros": 49999,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 100,
+      "modeled_fee_micros": 40000,
+      "net_collateral_micros": 49999,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "none",
+      "case": "narrow-sell",
+      "fee_blind_plan_net_micros": -110001,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 500,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 0,
+      "outcome_quantity": 0
+    },
+    {
+      "action": "none",
+      "case": "narrow-sell",
+      "fee_blind_plan_net_micros": -189941,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 700,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 0,
+      "outcome_quantity": 0
+    },
+    {
+      "action": "merge",
+      "case": "edge-buy",
+      "fee_blind_plan_net_micros": 89999,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 0,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 89999,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "edge-buy",
+      "fee_blind_plan_net_micros": 85359,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 100,
+      "modeled_fee_micros": 4640,
+      "net_collateral_micros": 85359,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "edge-buy",
+      "fee_blind_plan_net_micros": 66749,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 500,
+      "modeled_fee_micros": 23250,
+      "net_collateral_micros": 66749,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "edge-buy",
+      "fee_blind_plan_net_micros": 57469,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 700,
+      "modeled_fee_micros": 32530,
+      "net_collateral_micros": 57469,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "wide-buy",
+      "fee_blind_plan_net_micros": 729999,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 0,
+      "modeled_fee_micros": 0,
+      "net_collateral_micros": 729999,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "wide-buy",
+      "fee_blind_plan_net_micros": 690319,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 100,
+      "modeled_fee_micros": 39680,
+      "net_collateral_micros": 690319,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "wide-buy",
+      "fee_blind_plan_net_micros": 531719,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 500,
+      "modeled_fee_micros": 198280,
+      "net_collateral_micros": 531719,
+      "outcome_quantity": 8000000
+    },
+    {
+      "action": "merge",
+      "case": "wide-buy",
+      "fee_blind_plan_net_micros": 452419,
+      "fee_blind_quantity_feasible": true,
+      "fee_rate_bps": 700,
+      "modeled_fee_micros": 277580,
+      "net_collateral_micros": 452419,
+      "outcome_quantity": 8000000
+    }
+  ],
+  "publication_scope": "Development measurements. The public summary includes aggregate findings and omits per-case market outputs and venue metadata derived from the withheld exchange captures."
+}

@@ -1,0 +1,1639 @@
+{
+  "small": {
+    "process_peak_rss_kib": 2560,
+    "overall": {
+      "cases": 33,
+      "cost_aware_status": {
+        "candidate_found": 32,
+        "no_candidate": 1
+      },
+      "verified": 32,
+      "no_trade": 10,
+      "negative_scores": 0,
+      "pool_median": 1.0,
+      "route_median": 1.0,
+      "gas_units_median": 77000.0,
+      "phase1_status": {
+        "route_layout": 16,
+        "verified": 8,
+        "rejected": 9
+      },
+      "gross_repriced_status": {
+        "verified": 23,
+        "rejected": 10
+      },
+      "vs_phase1": {
+        "paired": 8,
+        "wins": 5,
+        "ties": 3,
+        "losses": 0,
+        "cost_aware_only": 24
+      },
+      "vs_gross_repriced": {
+        "paired": 23,
+        "wins": 14,
+        "ties": 7,
+        "losses": 2,
+        "cost_aware_only": 9
+      },
+      "exact_status": {
+        "optimal": 32,
+        "infeasible": 1
+      },
+      "exact_comparable": 32,
+      "exact_matches": 29,
+      "exact_gap_bps_max_positive_optima": 212.7659574468085,
+      "net_over_gross_dual_median": 0.3414675316826147,
+      "net_over_integer_bound_median": 0.04979193571531066,
+      "net_estimate_below_verified": 0,
+      "dual_us_median": 27.858999999999998,
+      "search_and_build_us_median": 173.019,
+      "verify_us_median": 0.511,
+      "total_us_median": 195.03
+    },
+    "groups": {
+      "high_arbitrage": {
+        "cases": 8,
+        "cost_aware_status": {
+          "candidate_found": 8
+        },
+        "verified": 8,
+        "no_trade": 8,
+        "negative_scores": 0,
+        "pool_median": 0.0,
+        "route_median": 0.0,
+        "gas_units_median": 0.0,
+        "phase1_status": {
+          "rejected": 8
+        },
+        "gross_repriced_status": {
+          "rejected": 8
+        },
+        "vs_phase1": {
+          "paired": 0,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 8
+        },
+        "vs_gross_repriced": {
+          "paired": 0,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 8
+        },
+        "exact_status": {
+          "optimal": 8
+        },
+        "exact_comparable": 8,
+        "exact_matches": 8,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.0,
+        "net_over_integer_bound_median": 0.0,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 30.2825,
+        "search_and_build_us_median": 1.8475000000000001,
+        "verify_us_median": 0.3825,
+        "total_us_median": 33.556
+      },
+      "high_swap": {
+        "cases": 9,
+        "cost_aware_status": {
+          "candidate_found": 8,
+          "no_candidate": 1
+        },
+        "verified": 8,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 1.0,
+        "route_median": 1.0,
+        "gas_units_median": 77000.0,
+        "phase1_status": {
+          "route_layout": 8,
+          "rejected": 1
+        },
+        "gross_repriced_status": {
+          "verified": 8,
+          "rejected": 1
+        },
+        "vs_phase1": {
+          "paired": 0,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 8
+        },
+        "vs_gross_repriced": {
+          "paired": 8,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {
+          "optimal": 8,
+          "infeasible": 1
+        },
+        "exact_comparable": 8,
+        "exact_matches": 8,
+        "exact_gap_bps_max_positive_optima": 0.0,
+        "net_over_gross_dual_median": 0.36275236858831306,
+        "net_over_integer_bound_median": 0.07600259748421086,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 21.505000000000003,
+        "search_and_build_us_median": 215.005,
+        "verify_us_median": 0.474,
+        "total_us_median": 234.14000000000001
+      },
+      "low_arbitrage": {
+        "cases": 8,
+        "cost_aware_status": {
+          "candidate_found": 8
+        },
+        "verified": 8,
+        "no_trade": 2,
+        "negative_scores": 0,
+        "pool_median": 2.0,
+        "route_median": 1.0,
+        "gas_units_median": 128000.0,
+        "phase1_status": {
+          "verified": 8
+        },
+        "gross_repriced_status": {
+          "verified": 7,
+          "rejected": 1
+        },
+        "vs_phase1": {
+          "paired": 8,
+          "wins": 5,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 7,
+          "wins": 6,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 1
+        },
+        "exact_status": {
+          "optimal": 8
+        },
+        "exact_comparable": 8,
+        "exact_matches": 8,
+        "exact_gap_bps_max_positive_optima": 0.0,
+        "net_over_gross_dual_median": 0.3121628537042934,
+        "net_over_integer_bound_median": 0.007220816399560361,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 29.625,
+        "search_and_build_us_median": 268.225,
+        "verify_us_median": 0.646,
+        "total_us_median": 304.58549999999997
+      },
+      "low_swap": {
+        "cases": 8,
+        "cost_aware_status": {
+          "candidate_found": 8
+        },
+        "verified": 8,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 3.0,
+        "route_median": 2.0,
+        "gas_units_median": 184000.0,
+        "phase1_status": {
+          "route_layout": 8
+        },
+        "gross_repriced_status": {
+          "verified": 8
+        },
+        "vs_phase1": {
+          "paired": 0,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 8
+        },
+        "vs_gross_repriced": {
+          "paired": 8,
+          "wins": 0,
+          "ties": 6,
+          "losses": 2,
+          "cost_aware_only": 0
+        },
+        "exact_status": {
+          "optimal": 8
+        },
+        "exact_comparable": 8,
+        "exact_matches": 5,
+        "exact_gap_bps_max_positive_optima": 212.7659574468085,
+        "net_over_gross_dual_median": 0.7723268872284978,
+        "net_over_integer_bound_median": 0.15131634323123683,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 22.127499999999998,
+        "search_and_build_us_median": 221.53300000000002,
+        "verify_us_median": 0.725,
+        "total_us_median": 240.4265
+      }
+    },
+    "independent_integer_matches": 33
+  },
+  "scale_100": {
+    "process_peak_rss_kib": 2880,
+    "overall": {
+      "cases": 24,
+      "cost_aware_status": {
+        "candidate_found": 24
+      },
+      "verified": 24,
+      "no_trade": 6,
+      "negative_scores": 0,
+      "pool_median": 7.5,
+      "route_median": 3.0,
+      "gas_units_median": 444000.0,
+      "phase1_status": {
+        "verified": 24
+      },
+      "gross_repriced_status": {
+        "verified": 24
+      },
+      "vs_phase1": {
+        "paired": 24,
+        "wins": 24,
+        "ties": 0,
+        "losses": 0,
+        "cost_aware_only": 0
+      },
+      "vs_gross_repriced": {
+        "paired": 24,
+        "wins": 16,
+        "ties": 8,
+        "losses": 0,
+        "cost_aware_only": 0
+      },
+      "exact_status": {},
+      "exact_comparable": 0,
+      "exact_matches": 0,
+      "exact_gap_bps_max_positive_optima": null,
+      "net_over_gross_dual_median": 0.5547270954335801,
+      "net_over_integer_bound_median": 0.008763393209356372,
+      "net_estimate_below_verified": 0,
+      "dual_us_median": 338.5845,
+      "search_and_build_us_median": 2096.968,
+      "verify_us_median": 2.2904999999999998,
+      "total_us_median": 2489.2035
+    },
+    "groups": {
+      "base_high_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 3,
+        "negative_scores": 0,
+        "pool_median": 0,
+        "route_median": 0,
+        "gas_units_median": 0,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.0,
+        "net_over_integer_bound_median": 0.0,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 373.653,
+        "search_and_build_us_median": 3175.546,
+        "verify_us_median": 1.2169999999999999,
+        "total_us_median": 3551.931
+      },
+      "base_high_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 3,
+        "gas_units_median": 486000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.9097840875947718,
+        "net_over_integer_bound_median": 0.02309645496938718,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 364.913,
+        "search_and_build_us_median": 2411.15,
+        "verify_us_median": 2.701,
+        "total_us_median": 2779.4519999999998
+      },
+      "base_low_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 7,
+        "route_median": 2,
+        "gas_units_median": 430000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.1406769863616377,
+        "net_over_integer_bound_median": 7.873312328627723e-05,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 360.471,
+        "search_and_build_us_median": 2093.171,
+        "verify_us_median": 2.433,
+        "total_us_median": 2388.532
+      },
+      "base_low_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 3,
+        "gas_units_median": 477000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.9200250558987181,
+        "net_over_integer_bound_median": 0.023425395027305642,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 321.28799999999995,
+        "search_and_build_us_median": 1833.504,
+        "verify_us_median": 2.374,
+        "total_us_median": 2190.391
+      },
+      "shifted_high_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 3,
+        "negative_scores": 0,
+        "pool_median": 0,
+        "route_median": 0,
+        "gas_units_median": 0,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.0,
+        "net_over_integer_bound_median": 0.0,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 307.568,
+        "search_and_build_us_median": 3145.9370000000004,
+        "verify_us_median": 1.131,
+        "total_us_median": 3533.478
+      },
+      "shifted_high_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 3,
+        "gas_units_median": 486000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.9056994302763541,
+        "net_over_integer_bound_median": 0.023060160965826387,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 311.086,
+        "search_and_build_us_median": 2424.823,
+        "verify_us_median": 3.528,
+        "total_us_median": 2730.5620000000004
+      },
+      "shifted_low_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 7,
+        "route_median": 2,
+        "gas_units_median": 430000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.13682645950795114,
+        "net_over_integer_bound_median": 8.495784134425867e-05,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 301.126,
+        "search_and_build_us_median": 1935.168,
+        "verify_us_median": 2.1799999999999997,
+        "total_us_median": 2332.6330000000003
+      },
+      "shifted_low_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 3,
+        "gas_units_median": 477000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.9149073242699035,
+        "net_over_integer_bound_median": 0.02338858684251752,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 330.589,
+        "search_and_build_us_median": 1834.797,
+        "verify_us_median": 2.322,
+        "total_us_median": 2168.38
+      }
+    }
+  },
+  "scale_1000": {
+    "process_peak_rss_kib": 4960,
+    "overall": {
+      "cases": 24,
+      "cost_aware_status": {
+        "candidate_found": 24
+      },
+      "verified": 24,
+      "no_trade": 0,
+      "negative_scores": 0,
+      "pool_median": 7.5,
+      "route_median": 2.0,
+      "gas_units_median": 413500.0,
+      "phase1_status": {
+        "verified": 24
+      },
+      "gross_repriced_status": {
+        "verified": 24
+      },
+      "vs_phase1": {
+        "paired": 24,
+        "wins": 24,
+        "ties": 0,
+        "losses": 0,
+        "cost_aware_only": 0
+      },
+      "vs_gross_repriced": {
+        "paired": 24,
+        "wins": 12,
+        "ties": 10,
+        "losses": 2,
+        "cost_aware_only": 0
+      },
+      "exact_status": {},
+      "exact_comparable": 0,
+      "exact_matches": 0,
+      "exact_gap_bps_max_positive_optima": null,
+      "net_over_gross_dual_median": 0.29990196394571195,
+      "net_over_integer_bound_median": 0.005301295130549513,
+      "net_estimate_below_verified": 0,
+      "dual_us_median": 734.7735,
+      "search_and_build_us_median": 1969.3425,
+      "verify_us_median": 5.4775,
+      "total_us_median": 2789.8
+    },
+    "groups": {
+      "base_high_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 4,
+        "route_median": 1,
+        "gas_units_median": 230000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.005057564350619008,
+        "net_over_integer_bound_median": 3.070725349895909e-05,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 702.597,
+        "search_and_build_us_median": 2125.18,
+        "verify_us_median": 5.1209999999999996,
+        "total_us_median": 2821.985
+      },
+      "base_high_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 3,
+        "gas_units_median": 486000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.5959526507238859,
+        "net_over_integer_bound_median": 0.01109023852576927,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 701.373,
+        "search_and_build_us_median": 1814.133,
+        "verify_us_median": 5.516,
+        "total_us_median": 2535.636
+      },
+      "base_low_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 2,
+        "gas_units_median": 439000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.027203740699244642,
+        "net_over_integer_bound_median": 0.00016516106623499716,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 669.8449999999999,
+        "search_and_build_us_median": 2167.899,
+        "verify_us_median": 5.16,
+        "total_us_median": 2813.337
+      },
+      "base_low_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 6,
+        "route_median": 2,
+        "gas_units_median": 337000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.5938445791813405,
+        "net_over_integer_bound_median": 0.011042520179956434,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 744.578,
+        "search_and_build_us_median": 1814.34,
+        "verify_us_median": 5.189,
+        "total_us_median": 2570.114
+      },
+      "shifted_high_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 4,
+        "route_median": 1,
+        "gas_units_median": 230000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.005028302729567103,
+        "net_over_integer_bound_median": 3.070725349895909e-05,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 759.919,
+        "search_and_build_us_median": 2110.933,
+        "verify_us_median": 5.112,
+        "total_us_median": 2896.0589999999997
+      },
+      "shifted_high_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 3,
+        "gas_units_median": 486000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.5942741360461424,
+        "net_over_integer_bound_median": 0.01108497685698834,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 760.08,
+        "search_and_build_us_median": 1812.267,
+        "verify_us_median": 8.506,
+        "total_us_median": 2620.166
+      },
+      "shifted_low_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 2,
+        "gas_units_median": 439000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.02704634763484633,
+        "net_over_integer_bound_median": 0.00016516106623499716,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 742.6120000000001,
+        "search_and_build_us_median": 2286.208,
+        "verify_us_median": 5.616,
+        "total_us_median": 3058.3759999999997
+      },
+      "shifted_low_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 6,
+        "route_median": 2,
+        "gas_units_median": 337000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.5922377897387462,
+        "net_over_integer_bound_median": 0.011038315576835229,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 824.087,
+        "search_and_build_us_median": 1768.477,
+        "verify_us_median": 5.247,
+        "total_us_median": 2614.138
+      }
+    }
+  },
+  "scale_10000": {
+    "process_peak_rss_kib": 25560,
+    "overall": {
+      "cases": 24,
+      "cost_aware_status": {
+        "candidate_found": 24
+      },
+      "verified": 24,
+      "no_trade": 0,
+      "negative_scores": 0,
+      "pool_median": 7.5,
+      "route_median": 2.0,
+      "gas_units_median": 413500.0,
+      "phase1_status": {
+        "verified": 24
+      },
+      "gross_repriced_status": {
+        "verified": 24
+      },
+      "vs_phase1": {
+        "paired": 24,
+        "wins": 24,
+        "ties": 0,
+        "losses": 0,
+        "cost_aware_only": 0
+      },
+      "vs_gross_repriced": {
+        "paired": 24,
+        "wins": 12,
+        "ties": 10,
+        "losses": 2,
+        "cost_aware_only": 0
+      },
+      "exact_status": {},
+      "exact_comparable": 0,
+      "exact_matches": 0,
+      "exact_gap_bps_max_positive_optima": null,
+      "net_over_gross_dual_median": 0.06413433529535206,
+      "net_over_integer_bound_median": 0.005212602031075987,
+      "net_estimate_below_verified": 0,
+      "dual_us_median": 4194.9685,
+      "search_and_build_us_median": 3331.3354999999997,
+      "verify_us_median": 45.0805,
+      "total_us_median": 7571.617
+    },
+    "groups": {
+      "base_high_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 2,
+        "gas_units_median": 439000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.0007280264523260077,
+        "net_over_integer_bound_median": 4.904563177220818e-05,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4114.632,
+        "search_and_build_us_median": 3423.255,
+        "verify_us_median": 43.203,
+        "total_us_median": 7632.844
+      },
+      "base_high_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 6,
+        "route_median": 2,
+        "gas_units_median": 337000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.13139768273610733,
+        "net_over_integer_bound_median": 0.010336532546352306,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4576.822,
+        "search_and_build_us_median": 3118.248,
+        "verify_us_median": 44.440999999999995,
+        "total_us_median": 8141.396000000001
+      },
+      "base_low_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 2,
+        "gas_units_median": 439000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.002677823316810036,
+        "net_over_integer_bound_median": 0.0001803913478516057,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 3945.53,
+        "search_and_build_us_median": 3454.826,
+        "verify_us_median": 40.174,
+        "total_us_median": 7487.7
+      },
+      "base_low_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 6,
+        "route_median": 2,
+        "gas_units_median": 337000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.13272334199885602,
+        "net_over_integer_bound_median": 0.01032677557214333,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4226.9400000000005,
+        "search_and_build_us_median": 3190.141,
+        "verify_us_median": 42.586,
+        "total_us_median": 7504.288
+      },
+      "shifted_high_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 2,
+        "gas_units_median": 439000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.0007277252408489804,
+        "net_over_integer_bound_median": 4.904563177220818e-05,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4171.3189999999995,
+        "search_and_build_us_median": 3542.4089999999997,
+        "verify_us_median": 45.775999999999996,
+        "total_us_median": 7856.795
+      },
+      "shifted_high_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 6,
+        "route_median": 2,
+        "gas_units_median": 337000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.13133674641057652,
+        "net_over_integer_bound_median": 0.010336532546352306,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4238.765,
+        "search_and_build_us_median": 3206.384,
+        "verify_us_median": 47.574000000000005,
+        "total_us_median": 7556.537
+      },
+      "shifted_low_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 8,
+        "route_median": 2,
+        "gas_units_median": 439000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 2,
+          "ties": 0,
+          "losses": 1,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.0026767154022364686,
+        "net_over_integer_bound_median": 0.0001803913478516057,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4055.462,
+        "search_and_build_us_median": 3357.4109999999996,
+        "verify_us_median": 48.87,
+        "total_us_median": 7520.650000000001
+      },
+      "shifted_low_swap": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 6,
+        "route_median": 2,
+        "gas_units_median": 337000,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 3,
+          "ties": 0,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.1326617908922827,
+        "net_over_integer_bound_median": 0.01032677557214333,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 4536.78,
+        "search_and_build_us_median": 2949.704,
+        "verify_us_median": 46.391,
+        "total_us_median": 7586.697
+      }
+    }
+  },
+  "historical": {
+    "process_peak_rss_kib": 2560,
+    "overall": {
+      "cases": 14,
+      "cost_aware_status": {
+        "candidate_found": 14
+      },
+      "verified": 14,
+      "no_trade": 6,
+      "negative_scores": 0,
+      "pool_median": 1.0,
+      "route_median": 1.0,
+      "gas_units_median": 77000.0,
+      "phase1_status": {
+        "verified": 14
+      },
+      "gross_repriced_status": {
+        "verified": 14
+      },
+      "vs_phase1": {
+        "paired": 14,
+        "wins": 1,
+        "ties": 13,
+        "losses": 0,
+        "cost_aware_only": 0
+      },
+      "vs_gross_repriced": {
+        "paired": 14,
+        "wins": 1,
+        "ties": 13,
+        "losses": 0,
+        "cost_aware_only": 0
+      },
+      "exact_status": {},
+      "exact_comparable": 0,
+      "exact_matches": 0,
+      "exact_gap_bps_max_positive_optima": null,
+      "net_over_gross_dual_median": 0.9955204621628853,
+      "net_over_integer_bound_median": 1.6174680810602247e-07,
+      "net_estimate_below_verified": 0,
+      "dual_us_median": 16.2805,
+      "search_and_build_us_median": 164.15499999999997,
+      "verify_us_median": 0.39799999999999996,
+      "total_us_median": 207.84
+    },
+    "groups": {
+      "19000100_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 3,
+        "negative_scores": 0,
+        "pool_median": 0,
+        "route_median": 0,
+        "gas_units_median": 0,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": null,
+        "net_over_integer_bound_median": 0.0,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 1.786,
+        "search_and_build_us_median": 415.04999999999995,
+        "verify_us_median": 0.318,
+        "total_us_median": 416.97499999999997
+      },
+      "19000100_swap": {
+        "cases": 4,
+        "cost_aware_status": {
+          "candidate_found": 4
+        },
+        "verified": 4,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 1.0,
+        "route_median": 1.0,
+        "gas_units_median": 77000.0,
+        "phase1_status": {
+          "verified": 4
+        },
+        "gross_repriced_status": {
+          "verified": 4
+        },
+        "vs_phase1": {
+          "paired": 4,
+          "wins": 1,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 4,
+          "wins": 1,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.9945332247355756,
+        "net_over_integer_bound_median": 0.0002318162401526811,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 32.092,
+        "search_and_build_us_median": 151.0005,
+        "verify_us_median": 0.5105,
+        "total_us_median": 182.906
+      },
+      "19000400_arbitrage": {
+        "cases": 3,
+        "cost_aware_status": {
+          "candidate_found": 3
+        },
+        "verified": 3,
+        "no_trade": 3,
+        "negative_scores": 0,
+        "pool_median": 0,
+        "route_median": 0,
+        "gas_units_median": 0,
+        "phase1_status": {
+          "verified": 3
+        },
+        "gross_repriced_status": {
+          "verified": 3
+        },
+        "vs_phase1": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 3,
+          "wins": 0,
+          "ties": 3,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": null,
+        "net_over_integer_bound_median": 0.0,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 1.87,
+        "search_and_build_us_median": 406.707,
+        "verify_us_median": 0.379,
+        "total_us_median": 408.593
+      },
+      "19000400_swap": {
+        "cases": 4,
+        "cost_aware_status": {
+          "candidate_found": 4
+        },
+        "verified": 4,
+        "no_trade": 0,
+        "negative_scores": 0,
+        "pool_median": 1.5,
+        "route_median": 1.5,
+        "gas_units_median": 105000.0,
+        "phase1_status": {
+          "verified": 4
+        },
+        "gross_repriced_status": {
+          "verified": 4
+        },
+        "vs_phase1": {
+          "paired": 4,
+          "wins": 0,
+          "ties": 4,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "vs_gross_repriced": {
+          "paired": 4,
+          "wins": 0,
+          "ties": 4,
+          "losses": 0,
+          "cost_aware_only": 0
+        },
+        "exact_status": {},
+        "exact_comparable": 0,
+        "exact_matches": 0,
+        "exact_gap_bps_max_positive_optima": null,
+        "net_over_gross_dual_median": 0.9955204621628853,
+        "net_over_integer_bound_median": 0.0002318283318533679,
+        "net_estimate_below_verified": 0,
+        "dual_us_median": 30.612000000000002,
+        "search_and_build_us_median": 153.445,
+        "verify_us_median": 0.5525,
+        "total_us_median": 184.8545
+      }
+    }
+  }
+}
