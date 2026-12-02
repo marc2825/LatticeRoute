@@ -27,7 +27,7 @@ Phase 8 implements single-condition settlement in Rust using the split, merge, a
 
 The Phase 9 development experiments normalized four public fee-free Polymarket binary markets and measured OKX reconnect behavior. The public snapshot exercises the same format, timing checks, and normalization on synthetic fixtures. The normalized prediction fixtures derive modeled custody from visible book depth. [Polymarket order-book API](https://docs.polymarket.com/api-reference/market-data/get-order-books-request-body) · [OKX public WebSocket](https://www.okx.com/docs-v5/en/) · [Fixture provenance](audit/snapshots/README.md#polymarket-binary-order-books)
 
-Phase 10 stores a block-pinned Ethereum replay with an initial state, forward deltas, and full-state digests. The prediction fee experiment applies the published collateral fee curve to scenarios with explicit per-lot rounding and can run on synthetic fixture books at hypothetical rates. The additional OKX observation is recorded as aggregate measurements. [Polymarket fee formula](https://docs.polymarket.com/trading/fees) · [Fixture provenance](audit/snapshots/README.md#phase-10-ethereum-recording) · [Phase 10 verification](docs/phase10.md)
+Phase 10 stores a block-pinned Ethereum replay with an initial state, forward deltas, and full-state digests. The prediction fee experiment applies the published collateral fee curve to scenarios with explicit per-lot rounding and can run on synthetic fixture books at hypothetical rates. The additional OKX observation is recorded as aggregate measurements. [Polymarket fee formula](https://docs.polymarket.com/trading/fees) · [Fixture provenance](audit/snapshots/README.md#phase-10-ethereum-recording) · [Verification summary](docs/verification.md)
 
 ## Papers
 

@@ -1,6 +1,6 @@
 # Market fixtures
 
-The exchange replay fixtures are generated from invented prices, sizes, IDs, and timestamps. The Ethereum records describe public chain state and retain their sources and checksums. The phase reports distinguish development measurements from public fixture runs.
+The exchange replay fixtures are generated from invented prices, sizes, IDs, and timestamps. The Ethereum records describe public chain state and retain their sources and checksums. The verification summary distinguishes development measurements from public fixture runs. [Verification summary](../../docs/verification.md)
 
 ## V2 reserves
 
@@ -48,7 +48,7 @@ for block in 19000100 19000400; do
 done
 ```
 
-Both capture scripts accept `--rpc` for an HTTPS archive endpoint that supports block-hash parameters. The offline decoder checks block and token identity and merges pools in address order within each model. [Phase 4 offline verification](../../docs/phase4.md)
+Both capture scripts accept `--rpc` for an HTTPS archive endpoint that supports block-hash parameters. The offline decoder checks block and token identity and merges pools in address order within each model. [Verification summary](../../docs/verification.md)
 
 ## Ethereum block stream
 

@@ -1,5 +1,7 @@
 # LatticeRoute
 
+English | [日本語](README.ja.md)
+
 [![Verification](https://github.com/marc2825/LatticeRoute/actions/workflows/ci.yml/badge.svg)](https://github.com/marc2825/LatticeRoute/actions/workflows/ci.yml)
 
 LatticeRoute is a Rust library for trade routing and arbitrage over market snapshots. A solver proposes an ordered plan of integer swaps. An independent evaluator replays the plan on the snapshot and scores it from the resulting balances. A plan that overspends, leaves an intermediate balance, misses a minimum output, or overflows a 256-bit amount is rejected without a score.
@@ -17,6 +19,8 @@ LatticeRoute is research software for offline experiments. Its adapters read pub
 - Revision-checked snapshot deltas, Ethereum block following with reorganization rollback, and sequence-checked order-book feeds.
 - A local browser view for inspecting routes and judgments.
 
+Each model was checked against an independent reference, such as Uniswap QuoterV2 responses, SciPy and CVXPY, exact rational arithmetic, or exhaustive integer enumeration. [Verification and limitations](docs/verification.md)
+
 ## Quick start
 
 The verification workflow uses Rust 1.95.0 and CPython 3.10 and 3.12 on Linux. The Rust library builds from this checkout with the vendored RouteViz dependency.
@@ -27,7 +31,7 @@ cargo run --locked --example replay
 cargo run --locked --features dual --example optimize
 ```
 
-To solve and independently judge a synthetic instance, build the local Python wheel and the CLI. [Python and benchmark setup](docs/phase3.md#インストールとapi)
+To solve and independently judge a synthetic instance, build the local Python wheel and the CLI. [Python guide](docs/python.md#installation)
 
 ```bash
 python3 -m venv .venv
@@ -81,13 +85,30 @@ verdict = latticeroute.judge(instance, submission)
 bound = latticeroute.upper_bound(instance)
 ```
 
-`latticeroute.MarketSearch` keeps a market session across revisions, and `solve_for` runs it with a deadline. `latticeroute.follow.MarketTracker` follows parent-linked revisions from a `BlockSource`, rolls back reorganizations within its retained history, and saves checkpoints. `latticeroute.depth.DepthFeed` applies sequence-linked order-book updates, disables the book after a gap, and resumes from a full snapshot.
+`latticeroute.MarketSearch` keeps a market session across revisions, and `solve_for` runs it with a deadline. `latticeroute.follow.MarketTracker` follows parent-linked revisions from a `BlockSource`, rolls back reorganizations within its retained history, and saves checkpoints. `latticeroute.depth.DepthFeed` applies sequence-linked order-book updates, disables the book after a gap, and resumes from a full snapshot. [Python guide](docs/python.md)
+
+### Built-in solvers
+
+The CLI and the Python package include every solver. In the Rust crate, the `dual` and `routeviz-baseline` features enable the solvers marked below.
+
+| Solver | Problem kind | Approach |
+| --- | --- | --- |
+| `exact` | `costed` | Exhaustive search over routes and integer amounts for small instances, with a node limit |
+| `hybrid` (`dual`) | `costed` | Dual-guided candidate routes, cost pruning, and beam search |
+| `gross-first` (`dual`) | `costed` | `hybrid` with costs ignored while building candidates, as a comparison |
+| `dual` (`dual`) | `standard` | Integer plan from the dual decomposition |
+| `routeviz-dijkstra`, `routeviz-bellman-ford`, `routeviz-amount-aware`, `routeviz-split-dp`, `routeviz-split-fw`, `routeviz-prime` (`routeviz-baseline`) | `standard` swap | RouteViz routing baselines |
+| `routeviz-arbitrage-scan` (`routeviz-baseline`) | `standard` arbitrage | RouteViz arbitrage scan |
+| `market-direct` | `market` | The best single pool |
+| `market-search` | `market` | Split routes and funded arbitrage across mixed pools, with an optional deadline |
+| `market-adaptive` | `market` | Direct search, `hybrid` on constant-product markets, or mixed search, depending on the request and market |
+| `prediction-complete-set` | `prediction` | Buy-and-merge or split-and-sell over fee-free books with a common lot |
 
 ### External solvers and benchmarks
 
 A subprocess solver reads one instance from stdin and writes one submission to stdout. The submission carries the protocol version and the proposed plan, never a score. [Protocol](docs/format.md#protocol-v1) · [Example solver](examples/solvers/direct.py)
 
-`latticeroute-bench` generates suites, runs built-in and external solvers under per-case deadlines, and compares the independently judged scores of paired runs. [Benchmark guide](docs/phase3.md#並列実験の再現)
+`latticeroute-bench` generates suites, runs built-in and external solvers under per-case deadlines, and compares the independently judged scores of paired runs. [Benchmark guide](docs/benchmarks.md)
 
 ### Visualizer
 
@@ -98,28 +119,14 @@ Open `web/dist/index.html` in a browser to inspect a bundled example, or load an
 | Document | Contents |
 | --- | --- |
 | [Problem and trade plan format](docs/format.md) | Market, objective, plan, cost, protocol, snapshot, and prediction formats |
+| [Python package](docs/python.md) | Installation, solving and judging, market sessions, block following, and order-book feeds |
+| [Benchmarks and external solvers](docs/benchmarks.md) | Suites, independent evaluation seeds, solver processes, and result files |
+| [Verification and limitations](docs/verification.md) | Independent references, recorded measurements by phase, limitations, and open work |
 | [Audit and benchmark reproduction](audit/README.md) | Commands for the public regressions, experiments, and read-only captures |
 | [Market fixtures](audit/snapshots/README.md) | Sources, block hashes, and checksums of the bundled data |
 | [Source and license records](PROVENANCE.md) | Upstream revisions, licenses, data sources, and papers |
 | [Publication scope](docs/publication.md) | What the public snapshot includes and how it was reviewed |
 | [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) | Development checks, issue reports, and vulnerability reports |
-
-The development roadmap and phase reports are written in Japanese. Each report records the completion criteria, design decisions, and measurements from the development version. The public fixtures for exchange books are synthetic, so public runs differ from the recorded exchange measurements.
-
-| Phase | Report |
-| --- | --- |
-| 0 | [Evaluator baseline and RouteViz regressions](docs/phase0.md) |
-| 1 | [Dual decomposition and verification](docs/phase1.md) |
-| 2 | [Execution costs and comparison](docs/phase2.md) |
-| 3 | [Python API, CLI, and solver experiments](docs/phase3.md) |
-| 4 | [Concentrated liquidity and historical market replay](docs/phase4.md) |
-| 5 | [Mixed routing, snapshot reuse, and the local visualizer](docs/phase5.md) |
-| 6 | [Block following and mixed order-book routing](docs/phase6.md) |
-| 7 | [Checkpoint recovery and sequenced order books](docs/phase7.md) |
-| 8 | [Prediction settlement, retained candidates, and live replay](docs/phase8.md) |
-| 9 | [Complete-set proposals, deadlines, and feed recovery](docs/phase9.md) |
-| 10 | [Cold-start profiling, fee scenarios, and RPC comparison](docs/phase10.md) |
-| — | [Development roadmap](ROADMAP.md) |
 
 ## Repository layout
 
